@@ -1,13 +1,15 @@
-# yang-ppt-framework · 学术思路框架构图与 PPT「一框一线」Agent Skill
+# yang-ppt-framework · 我给杨老师画图的方法（学术框架构图与 PPT「一框一线」Agent Skill）
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
-[![Fidelity: 95/100 Grade A](https://img.shields.io/badge/Nuwa_Fidelity-95%2F100_(Grade_A)-success)](FIDELITY.md)
+[![Status: v0.1 single project](https://img.shields.io/badge/Status-v0.1_single--project-orange)](#保真度盲评成绩单--fidelity-benchmark)
 [![Quality Check: 15/15 Passed](https://img.shields.io/badge/Quality_Check-15%2F15_Passed-blue)](SKILL.md)
 [![Agents: Claude Code | Codex | Gemini CLI](https://img.shields.io/badge/Agents-Claude_Code_%7C_Codex_%7C_Gemini_CLI-6f42c1)](#快速安装--quick-install)
 
-> **Distilling academic framework diagramming thinking & native PowerPoint box-and-line (`一框一线`) publication craft into a portable Agent Skill.**
+> **How I (Ruipeng Lu) draw research framework diagrams for Prof. Yang Juhua: diagramming thinking & native PowerPoint box-and-line (`一框一线`) publication craft, packaged as a portable Agent Skill.**
 >
-> 将资深社会学/人口学学者（杨菊华教授课题组）历经百余轮重大课题与实证论文打磨定型的**学术框架构图思维、砍图审图纪律与 PowerPoint 原生「一框一线」出版级制图工程**，按女娲（`nuwa-skill`）六步法蒸馏为可跨端调用的开源 Agent Skill。
+> 这是我（卢瑞鹏）给杨菊华老师画课题与论文框架图时形成的方法：**学术框架构图思维、按审改意见砍图的纪律，以及 PowerPoint 原生「一框一线」出版级制图工程**。杨老师负责审图和定稿，这里记的是执笔人的画法，不代表杨老师本人的观点。按女娲（`nuwa-skill`）六步法蒸馏为可跨端调用的开源 Agent Skill。
+>
+> **v0.1 只有一个项目的语料**（一项国家社科基金重大项目的投标书与开题报告），心智模型尚未跨项目验证，见下方「保真度盲评」的说明。
 
 ---
 
@@ -44,8 +46,8 @@
 
 ### 核心组件一览
 - **8 个实战招式（Moves）**：涵盖长文立问选构型、前置剥离三线表、单页手术台 AB 比选砍枝蔓、右侧等高方法泳道、跨文体裁图去重、负坐标破界逆向字号、白底压线签拓扑编码、2× EMF 锁版入书。
-- **5 个心智模型（Mental Models）**：双端理论支架转译器、跨尺度颗粒度守恒、拓扑即论证语法、低摩擦活体画布协作契约、终点版心倒推制图工程（均附跨场景一手证据与明确失效边界）。
-- **9 条快速启发式 + 4 条常见误读纠偏 + 3 处真实内在张力**：保留学术制图中的真实权衡（如百框竖图纸面精读 vs 16:9 答辩投屏失焦、PPT 图片化三线表工整度 vs 脱离 Word 修订流漏改风险）。
+- **5 个候选心智模型（Mental Models，v0.1 只在一个项目里验证）**：双端理论支架转译器、跨尺度颗粒度守恒、拓扑即论证语法、低摩擦活体画布协作契约、终点版心倒推制图工程（均附跨场景一手证据与明确失效边界）。
+- **10 条快速启发式 + 4 条常见误读纠偏 + 3 处真实内在张力**：保留学术制图中的真实权衡（如百框竖图纸面精读 vs 16:9 答辩投屏失焦、PPT 图片化三线表工整度 vs 脱离 Word 修订流漏改风险）。
 - **14 张一手实证案例卡（`references/casebook.md`）**：含 42.9% 反例、试错与返工代价案例（`C01`–`C14`），配合 11 段原话与图面转译语料（`references/voice.md`）。
 - **零位图可编辑成品示例（`examples/demo_yang_framework.pptx`）**：通过 `OfficeCLI` 纯命令行构建并通过 OpenXML 架构零错误校验。
 
@@ -77,7 +79,7 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 
 ## 四大典型调用口令示例 | Usage Examples
 
-本 Skill 不会在一般性对话中自动干扰，当你在对话中提到**「用杨菊华框架画图」「一框一线」「按杨老师视角审图」「切换到 yang-ppt-framework」**时即刻激活：
+本 Skill 不会在一般性对话中自动干扰，当你在对话中提到**「用我给杨老师画图的方法」「一框一线」「按给杨老师交图的标准审图」「切换到 yang-ppt-framework」**时即刻激活：
 
 ### 1. 读稿构图（从长篇初稿提炼关系架构与 Mermaid 蓝图）
 ```text
@@ -88,7 +90,7 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 
 ### 2. 百框初稿审图瘦身（诊断超载路线图与美工腔病灶）
 ```text
-请按杨老师视角审图（yang-ppt-framework）：我画了一页 230 框的课题技术路线图，
+请按给杨老师交图的标准审这张图（yang-ppt-framework）：我画了一页 230 框的课题技术路线图，
 顶部用了 Why-What-How 分段，中间塞进了 CHARLS 的 35 个具体题项和熵权法公式，
 最底下横拉了一条「文献法、问卷法、访谈法」，还配了四个蓝紫渐变工程框。
 请逐刀指出病灶并给出砍图瘦身与图表分流方案。
@@ -96,7 +98,7 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 
 ### 3. 跨文体裁图去重（如 80 页申报书 → 30 页开题报告 / 期刊论文 / 答辩 PPT）
 ```text
-用杨菊华框架画图视角帮我做跨文体裁图：我们课题投标书原本有 25 张矢量图（含 5 张百框子课题路线图），
+用我给杨老师画图的方法帮我做跨文体裁图：我们课题投标书原本有 25 张矢量图（含 5 张百框子课题路线图），
 现在要压缩成 30 页的立项开题报告和 15 分钟的 16:9 现场答辩 PPT。哪些图必须整张砍掉？
 哪些图需要拆解重排以防投屏失焦？正文中引述图表的句子该怎么删改？
 ```
@@ -115,8 +117,8 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 
 ```text
 yang-ppt-framework/
-├── SKILL.md                           # 核心技能指令文件（双层架构、8招式、5心智模型、9启发式、边界与来源）
-├── FIDELITY.md                        # 独立三代理双臂盲评保真度报告（95/100 · Grade A）
+├── SKILL.md                           # 核心技能指令文件（双层架构、8招式、5候选心智模型、10启发式、边界与来源）
+├── FIDELITY.md                        # 双臂盲评报告（v0.1.0 自评 95/100，及 v0.1.1 复评说明）
 ├── README.md                          # 开源项目说明文档（中英结合）
 ├── CHANGELOG.md                       # 版本演进日志
 ├── LICENSE                            # MIT 开源许可证
@@ -141,7 +143,9 @@ yang-ppt-framework/
 
 ---
 
-## 保真度盲评成绩单 | Fidelity Benchmark (95/100 · Grade A)
+## 保真度盲评成绩单 | Fidelity Benchmark
+
+> **v0.1.0 这组分数要打折看**：两组答题和裁判用的是同一个模型，封存题和训练语料出自同一个项目，H3 题干带了答案提示，95/100 是蒸馏方自评。v0.1.1 改写了 H3 题干，并换用不同模型重新盲评，见 [`FIDELITY.md`](FIDELITY.md) 末尾的 v0.1.1 一节。
 
 本项目在发布前严格遵循 `nuwa-skill` 验证规程，采用**三代理物理隔离双臂盲评**（`arm-skill` 仅读运行时三件套 vs `arm-bare` 裸模型基线，脱敏随机打乱后由独立考官 `blind-judge` 对照封存件 `holdout.md` **先锁分落盘、后揭盲核真**）：
 
@@ -161,9 +165,10 @@ yang-ppt-framework/
 `v0.1.0` 的核心实证锚点主要来自同一国家社科重大项目周期（87 页投标书、30 页终版图表母本及历史演化链、31 页开题报告修订稿）。后续我们将利用女娲（`nuwa-skill`）的**「更新与升级（Update & Upgrade）」**工作流持续迭代开源版本：
 
 1. **扩充单篇中外文期刊论文语料**：纳入更多微观实证论文（中文顶刊单/双栏、SSCI 英文顶刊黑白框架图）的 `.pptx` 母本，校准只有单张核心机制图时的颗粒度保留边界与双栏缩放参数。
-2. **补齐半页极简对位小图模式**：针对 `FIDELITY.md` 披露的 H1「大图重装备惯性」，补充 10–15 框极简双侧正交折线直连范式与 `OfficeCLI` 批处理模板。
+2. **补齐半页极简对位小图模式**：v0.1.1 已加「单关系小图不加码」启发式（证据取自非封存的第 5、6 章图）；还缺 10–15 框极简双侧正交折线直连范式与 `OfficeCLI` 批处理模板。
 3. **补充质性过程图与 16:9 答辩拆图配方**：沉淀从 A4 竖版百框路线图一键降维拆解为 3–5 页 `≤20 框` 横版答辩演讲图的标准化工作流。
 4. **融合一手审图批注与口头反馈**：随未来新课题推进，按证据分级规范增量合入导师书面批注与组会审图纪要，检验并修正现有心智模型的失效边界。
+5. **跨项目封存题**：第二个项目的语料到位后，从新项目里抽封存题重做双臂盲评，再决定 5 条候选心智模型的去留。
 
 本地运行机器质检命令（需安装 `nuwa-skill`）：
 ```bash
@@ -176,7 +181,7 @@ python3 ~/.agents/skills/huashu-nuwa/scripts/quality_check.py ./
 
 - **[alchaincyf/nuwa-skill（花叔 · 女娲 Skill 造人术）](https://github.com/alchaincyf/nuwa-skill)**：提供了人物/团队认知框架蒸馏的六步方法论（先验快照、封存防作弊、三重验证心智模型、内在张力保留、机器质检 `quality_check.py` 与双臂盲评验证体系）。
 - **[iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)**：提供了跨平台、零位图、直接操控 OpenXML 原生 `shape` / `connector` / `table` DOM 节点并执行架构校验的命令行基础设施。
-- **杨菊华教授及课题组同仁**：感谢在长期重大课题攻坚与论文打磨中确立的严谨社科学术制图品味与方法论训练。本项目仅提炼公开可复用的学术构图思维与制图工程规范，不包含任何未公开原始申报书正文文档。
+- **杨菊华老师及课题组同仁**：感谢杨老师在重大课题攻坚与论文打磨中的审图和改稿，这套画法是在这些审改里收敛出来的。本项目仅提炼公开可复用的学术构图思维与制图工程规范，不包含任何未公开原始申报书正文文档。
 
 ## License
 
