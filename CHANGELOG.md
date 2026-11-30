@@ -5,6 +5,20 @@ All notable changes to `yang-ppt-framework` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-01
+
+### Changed
+- **Repositioned** as the author's (Ruipeng Lu) method of drawing framework figures for Prof. Yang Juhua; it does not represent Prof. Yang's own views. New trigger phrases (「用我给杨老师画图的方法」「按给杨老师交图的标准审图」).
+- **Provenance purification**: an independent session that never saw the earlier draft checked 3,212 statements against the 13 primary project files and the archive checklist (2,444 verified, 96 wrong, 482 untraceable, 33 labeled inference, 157 unlabeled inference). Runtime files (`SKILL.md`, `casebook.md`, `voice.md`) were rewritten: wrong values corrected, untraceable details removed (e.g. the "7-hour blind format test", clipboard import path, intermediate file sizes, a "160-box hard cap"), induced rules and interpretations labeled as such, combined quotes marked as paraphrase. Research drafts keep their original text with per-line review annotations.
+- `officecli` and `nuwa-skill` are now described as present-day tooling, not as part of the 2022–2023 project history.
+- The five mental models are labeled **candidates (v0.1, single project)**; README and SKILL state that all evidence comes from one project.
+- Revision account names and a third-party name taken from document metadata were replaced with neutral labels.
+- `holdout.md`: H2/H3 answer requirements rewritten in neutral wording (the old prompts leaked the answer structure); H3 height corrected to 58.32 cm; scoring rubrics labeled as test design.
+
+### Added
+- Heuristic **单关系小图不加码** (small single-relation figures stay small), with evidence from non-holdout slides only.
+- `FIDELITY.md` v0.1.1 section: re-evaluation of H1–H3 with a different answer model and a different judge model.
+
 ## [0.1.0] - 2026-11-30
 
 ### Added
