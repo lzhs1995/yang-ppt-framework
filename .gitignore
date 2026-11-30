@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Microsoft Office / LibreOffice lock & temp files
+~$*
+.~lock.*
+
+# Python bytecode & cache
+__pycache__/
+*.pyc
+
+# Skill & runtime temp files
+.last-update-check
+*.tmp
