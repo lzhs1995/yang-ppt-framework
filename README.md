@@ -130,6 +130,12 @@ python3 ~/.agents/skills/huashu-nuwa/scripts/quality_check.py ./
 
 ---
 
+## 实战手册 | End-to-End Playbook
+
+- **[从 Word 课题申报书到原生「一框一线」PPTX 及人机协同精修实战手册（`docs/WORD_TO_PPTX_PLAYBOOK.md`）](docs/WORD_TO_PPTX_PLAYBOOK.md)**：涵盖新课题申报书 `.docx` 到可编辑 `.pptx` 再回嵌 Word 的四步标准流、3 套分档位直出提示词模板（`G4b` / `G4c`·`G1` / `G4a`），以及针对画布红字批注、Word 批注/修订与口头反馈的人机协同迭代修改规程。
+
+---
+
 ## 致谢 | Credits & Acknowledgements
 
 - **[alchaincyf/nuwa-skill（花叔 · 女娲 Skill 造人术）](https://github.com/alchaincyf/nuwa-skill)**：提供了认知框架蒸馏、先验对比、封存盲评、「更新与升级」增量迭代工作流与 `quality_check.py` 质检工具。
