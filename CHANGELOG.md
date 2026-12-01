@@ -7,20 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.2.0-draft] - 2026-12-01
 
-### Added
-- **Multi-Project, Multi-Genre Corpus Distillation (`25` non-holdout projects, `82` deduplicated diagram evolution chains)**: Expanded empirical coverage from `1` major grant project (`[P18]`) to `25` non-holdout projects (`[P01]`–`[P07]`, `[P09]`–`[P18]`, `[P20]`–`[P21]`, `[P24]`–`[P28]`, `[P30]`), spanning `53` `.pptx` files (`783` slides, `29,992` native shapes `p:sp`, `8,287` native connectors `p:cxnSp`) and paired manuscripts.
-- **Step-1 Genre & Topology Dispatcher (`第一步：文体与图类分流器`) in `SKILL.md`**: Routes tasks before setting box budgets, aspect ratios, colors, font sizes, and method lanes across mutually-exclusive `82` chains: (1) journal article mechanism & theory review figures (`G1`, `n=5` core chains / `n=16` total), (2) academic monograph 4-tier book systems (`G3a+G3b`, `n=29` core chains; `36` items including `[P05]` early/split drafts), (3) grant/report frameworks (`G4a+G4b+G4c`, `n=23` chains / `n=21` across 4 core sub-tiers), and (4) English Coleman's boat (`G2`, `n=1`, low sample), special sociological topologies (`G5`, `n=7`: intergenerational/cumulative axes `n=2`, lifecycle rings `n=1`, 5-generation kinship grid `n=1`, classic book trees `n=3`), plus livelihood & presentation frameworks (`G6`, `n=6`).
-- **Anti-Overbuilding Discipline & Pre-Delivery 8-Point Quantitative Checklist**: Grounded in slide `批注（推定）` and manuscript pairings (`[P06/F07/S1]` → `[P06/F05/S2]` removing unsupported multi-actor blocks, `[P20/F02/S2]` → `[P20/F02/S3]` stripping awkward macro-theory boxes for `[P20/F03]`, and `[P18/F13/S1]` → `[P18/F04/S17]` removing policy slogans from the master roadmap).
-- **Expanded Empirical Reference Library**:
-  - `references/casebook.md`: Expanded from `14` to `24` case cards (`C01`–`C24`), adding `10` cross-genre evolution, subtraction, monograph proof-pruning, SmartArt-failure, and special-topology cases (`C15`–`C24`) and backfilling `[P18/F04]` anchors on `C01`–`C14` (including off-canvas left-wing workbench correction on `C05` `[P18/F07/S20]`).
-  - `references/voice.md`: Expanded to `7` categories and `18` verbatim/translation/annotation samples (`V01`–`V18`).
-  - `references/sources/corpus-index.md` & `references/fact_claims.jsonl`: Updated to index all `25` non-holdout projects and map factual statements to verified IDs.
+### 新增
+- **多项目多文体实证语料扩展（`25` 个非封存项目、`82` 条去重框图演化链）**：语料范围由 `v0.1` 的单一重大投标书项目 `[P18]` 扩充至 `25` 个非封存项目（`[P01]`–`[P07]`、`[P09]`–`[P18]`、`[P20]`–`[P21]`、`[P24]`–`[P28]`、`[P30]`），实测覆盖 `53` 份 `.pptx`（`783` 页幻灯片、`29,992` 个原生形状 `p:sp`、`8,287` 条原生连接符 `p:cxnSp` `[P01/F02/S1]`、`[P18/F04/S17]`）与 `15` 份含图文稿的 `212` 项内嵌媒体（保留 `205` 条图文复用比对记录）；跨文件同源归并名册见 `references/sources/corpus-index.md` 第三节。
+- **`SKILL.md`「第一步：文体与图类分流器」（归纳，覆盖 `6` 大上位类别 `G1`–`G6`、含 `9` 个互斥子类共 `82` 条去重演化链）**：动笔前先按文体判别框数预算、宽高比、配色、字号与是否设右侧方法栏——① `G1` 中文期刊与专题论文机制/综述图（`n=16` `[P20/F02/S3]`、`[P24/F02/S4]`）；② `G2` 英文跨层无框斜线机制图（`n=1` `[P13/F03/S1]`，样本少）；③ `G3` 学术专著体系框图（`n=29`：`G3a` 全书总构架与章导言图 `n=13` `[P25/F06/S1]`，`G3b` 章内概念/分类/专题小图 `n=16` `[P30/F02/S1]`）；④ `G4` 课题与报告框架图（`n=23`：`G4a` 结项报告与 `5` 页重大选题框图 `n=8` `[P04/F02/S1]`、`[P06/F05/S1]`，`G4b` 重大标书整页竖卷路线图 `n=6` `[P18/F04/S17]` 单项目样本少，`G4c` 重大标书章内局部横图 `n=9` `[P18/F04/S5]` 单项目样本少）；⑤ `G5` 多元特殊几何拓扑图（`n=7`：三代阶梯轴与跨期极性弧 `n=2` `[P01/F02/S1]`、`[P10/F02/S1]`，圆环/扇区周期图 `n=1` `[P03/F03/S1]`，经典著述目录分类树 `n=3` `[P15/F02/S1]`、`[P17/F02/S1]`，五代亲属正交网格 `n=1` `[P26/F02/S3]`，部分亚类样本少）；⑥ `G6` 汇报课件内嵌总分框图与生计图（`n=6` `[P27/F02/S1]`、`[P28/F03/S2]`）。
+- **反过度建造纪律与出图前八项量化自检清单（归纳）**：依据幻灯片原页「批注（推定）」与配对定稿（如 `[P06/F07/S1]` → `[P06/F05/S2]` 砍除无正文依托的四主体模块、`[P20/F02/S2]` → `[P20/F02/S3]` 剥离悬挂理论背景框入稿 `[P20/F03]`、`[P18/F13/S1]` → `[P18/F04/S17]` 移除总图四项工程口号），确立紧贴原文信息量做减法与版心字号折算核验清单。
+- **实证参考库与溯源底座扩充**：
+  - `references/casebook.md`：由 `14` 张扩充至 `24` 张实证案例卡（`C01`–`C24`），新增跨文体瘦身、专著清样删图、SmartArt 解组反例与特殊拓扑精修案例（`C15`–`C24`），并为 `C01`–`C14` 补齐 `[P18]` 事实锚点与左翼停靠区校订 `[P18/F07/S20]`。
+  - `references/voice.md`：扩充至 `7` 类场景、`18` 组图面词组与审改记录样本（`V01`–`V18`）。
+  - `references/sources/corpus-index.md` 与 `references/fact_claims.jsonl`：建立 `25` 个非封存项目的 `107` 个文件台账、`82` 条去重演化链名册与逐行事实编号映射。
 
-### Changed
-- **Narrowed `v0.1` Single-Project Rules**: Restricted the `99–156 sp` vertical long-scroll canvas, `22pt` body text, top-banner research question, and full-height right-side `研究方法` swimlane to **Tier 3① Major Grant Full-Page Roadmaps** (`n=6` chains in `[P18/F04]`), resolving the cross-genre overfitting observed in `v0.1.1` cross-project testing (`22/40` vs bare `24/40`).
-- **Calibrated Epistemological, Provenance & Privacy Guardrails**:
-  - Separated native connectors (`p:cxnSp`) from shape-based lines/arrows/braces (`p:sp`); documented dual-track media embedding (`.emf` for grants/articles vs cropped `.png` in monograph clean proofs `[P30/F03]`) and functional colors (`#0070C0`/`#FAFFDA`/`#00B0F0`/`#9E0848`) in 5-page topic proposals and closing reports (`[P04/F02/S1]`, `[P06/F05/S1]`).
-  - Explicitly labeled every induced rule with `(归纳，适用文体：…，去重样本数：n=…)` and marked `1–2` sample sub-genres as `样本少`; labeled slide review boxes as `批注（推定）` with `unknown` author, anonymized metadata accounts (`账号01`, `账号05`, etc.), clarified `revision` as cumulative Office save count across shared templates (`2013-03-18T00:06:45Z`, `2022-04-23T08:16:13Z`), marked timestamps in UTC, and updated `调研时间` to `2026-12-01`.
+### 变更
+- **收窄 `v0.1` 单项目高密度规则（归纳）**：将 `99–156 sp` 纵向破界长卷、`22pt` 主框字号与右侧等高贯通「研究方法」泳道收窄为 `G4b` 重大投标书整页路线图专属（`n=6` `[P18/F04/S17]`、`[P18/F04/S22]`–`[P18/F04/S26]`，单项目样本少），纠正 `v0.1.1` 跨文体盲评基线（核对点 `22/40` 对裸答 `24/40`）暴露的单项目规则外推偏差。
+- **校准物理图元口径、入稿载体与溯源合规边界**：
+  - 区分原生连接符 `p:cxnSp` 与形状图元 `p:sp`（括号/箭头块）（归纳）；记录申报书与论文 `.emf` 矢量入稿 `[P18/F05]`、`[P20/F03]` 与托育专著出版清样 `29` 幅裁剪 `.png` 入稿（`n=1` `[P30/F03]`，样本少），以及 `5` 页选题表与结项总图的 `#0070C0`/`#FAFFDA`/`#00B0F0`/`#9E0848` 功能色（`n=2` `[P04/F02/S1]`、`[P06/F05/S1]`，样本少）。
+  - 规则句统一标明「归纳、适用文体与去重样本数」，`1–2` 个样本的亚类标明「样本少」；画布审改文字框统一标「批注（推定）」且作者记 `unknown`；元数据账号采用化名（`账号01`、`账号05` 等）并清除第三方姓名；说明 `revision` 为共享底板谱系（如 `2013-03-18T00:06:45Z`、`2022-04-23T08:16:13Z` UTC）的累计保存计数；区分 Office 保存截止日（`2024-12-24` UTC `[P30/F02]`、`[P30/F05]`）与清样 PDF 时间戳（`2025-01-13T12:42:49Z` UTC `[P30/F04]`），更新调研时间为 `2026-12-01`。
 
 ## [0.1.1] - 2026-12-01
 
