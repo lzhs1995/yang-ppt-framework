@@ -13,6 +13,10 @@
 
 ---
 
+[看案例 C02 的两版图稿怎么改](https://www.youtube.com/watch?v=Vth0ChlOHFw)：卢瑞鹏执笔的课题图把「经验分析」改为「经验论证」，视频另用 officecli 生成的公开 PPT 示例，展示一条连接符如何绑定两个框。
+
+[Compare the two versions of case C02](https://www.youtube.com/watch?v=Vth0ChlOHFw) to see why “empirical analysis” became “empirical argument” in the project diagram Ruipeng Lu drew, then inspect a connector in a separate PowerPoint example made with officecli.
+
 ## 项目定位与核心特色 | Overview & Key Features
 
 在社会科学论文写作与课题申报中，常见的框架图问题是：按章节目录平铺成组织树、用彩色渐变框和小字号、把研究方法压成图底一行、用模糊的 PNG 截图入书。
