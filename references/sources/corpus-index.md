@@ -35,8 +35,8 @@
 |---|---|---|---|
 | 北京市婚姻家庭母本整包复制 | `[P04/F03/S1/slide]`–`[P04/F03/S38/slide]` | `[P06/F03/S8/slide]`–`[P06/F03/S45/slide]` | `38` 页逐页字符二元组 `Dice = 0.8057–1.0000`（其中 `[P06/F03/S13/slide]` 为六阶段生命周期词条） |
 | 北京市婚姻家庭结项总框架图 | `[P04/F02/S1/slide]`（`90 sp / 33 cxnSp`） | `[P04/F03/S3/slide]`、`[P06/F03/S10/slide]` | 框线数均为 `90 sp / 33 cxnSp`，字符二元组 `Dice = 1.00` |
-| 工作-家庭平衡支持主客体图 | `[P25/F06/S36/slide]`（`26 sp / 4 cxnSp`） | `[P06/F03/S1/slide]`、`[P05/F02/S22/slide]`、`[P05/F03/S33/slide]`、`[P25/F06/S43/slide]` | 字符二元组 `Dice = 0.967`（`[P06/F03/S1/slide]` 为蓝底 `0070C0`，`[P05]`/`[P25]` 各页为黑白 `noFill`） |
-| 家庭生命周期八阶段圆环图 | `[P03/F02/S1/slide]`、`[P03/F03/S1/slide]` | `[P02/F02/S4/slide]`、`[P02/F02/S5/slide]`、`[P02/F02/S6/slide]` | 线切版 `18 sp / 6 cxnSp`（`Dice = 1.00`），扇形 `pie` 版 `25 sp / 0 cxnSp`（`Dice = 0.9937`） |
+| 工作-家庭平衡支持主客体图 | `[P25/F06/S36/slide]`（`26 sp / 4 cxnSp`） | `[P06/F03/S1/slide]`、`[P05/F02/S22/slide]`、`[P05/F03/S33/slide]`、`[P25/F06/S43/slide]` | 字符二元组 `Dice = 0.967`（部分示例含 `solidFill` 与 `grpFill`：`[P06/F03/S1/slide]`、`[P05/F02/S22/slide]`、`[P25/F06/S43/slide]` 各为 `noFill 17 / solidFill 6 / grpFill 3`，正稿 `[P05/F03/S33/slide]`、`[P25/F06/S36/slide]` 各为 `noFill 24 / solidFill 2`） |
+| 家庭生命周期八阶段圆环图 | `[P03/F02/S1/slide]`、`[P03/F03/S1/slide]` | `[P02/F02/S4/slide]`、`[P02/F02/S5/slide]`、`[P02/F02/S6/slide]` | 线切版 `18 sp / 6 cxnSp`（同构页 `Dice = 1.00`），扇形 `pie` 版 `25 sp / 0 cxnSp`（与 `[P02/F02/S4/slide]`–`[P02/F02/S6/slide]` 字符二元组 `Dice` 最高约 `0.9927`） |
 | 人口规模⇄口手脑极简弧线图 | `[P16/F02/S1/slide]`（`9 sp / 6 cxnSp`） | `[P11/F03/S1/slide]`、`[P11/F03/S2/slide]` | `6` 个短标签文字完全一致 |
 | 双重空间场域性别与生育率链 | `[P12/F03/S2/slide]`、`[P14/F03/S3/slide]` | `[P12/F05/S1/slide]`–`[P12/F05/S25/slide]`、`[P11/F03/S3/slide]`–`[P11/F03/S9/slide]` | 配对论文 `[P11/F02/S0/file]`–`[P14/F02/S0/file]` SHA-256 前 7 位同为 `586911e`；幻灯片共享双场域模态与矩阵节点词（归纳归并） |
 | 离婚性别-阶层机制演化链 | `[P20/F02/S3/slide]`（`39 sp / 19 cxnSp`） | `[P21/F02/S1/slide]`–`[P21/F02/S2/slide]`、`[P20/F04/S1/slide]`–`[P20/F04/S7/slide]` | 配对论文 `[P20/F03/S0/file]` 与 `[P21/F03/S0/file]` SHA-256 前 7 位同为 `47975ad`；两目录 `.pptx` 共享 `2022-04-23T08:16:13Z` 底板与同构机制节点（归纳归并） |
