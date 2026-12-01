@@ -13,7 +13,7 @@
 
 ---
 
-[看案例 C02 的兩版圖稿怎麼改](https://www.youtube.com/watch?v=Vth0ChlOHFw)：盧瑞鵬執筆的課題圖把「經驗分析」改為「經驗論證」，影片另用 officecli 生成的公開簡報示例展示一條連接符如何綁定兩個框。
+[看案例 C02 的两版图稿怎么改](https://www.youtube.com/watch?v=Vth0ChlOHFw)：卢瑞鹏执笔的课题图把「经验分析」改为「经验论证」，视频另用 officecli 生成的公开 PPT 示例，展示一条连接符如何绑定两个框。
 
 [Compare the two versions of case C02](https://www.youtube.com/watch?v=Vth0ChlOHFw) to see why “empirical analysis” became “empirical argument” in the project diagram Ruipeng Lu drew, then inspect a connector in a separate PowerPoint example made with officecli.
 
