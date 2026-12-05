@@ -1,9 +1,23 @@
-# yang-ppt-framework · 我给杨老师画图的方法（多文体学术框架构图与 PPT「一框一线」Agent Skill）
+<div align="center">
 
+<img src="assets/logo.svg" alt="yang-ppt-framework 标志：两个框由一条连接线相连" width="80">
+
+# yang-ppt-framework · 我给杨老师画图的方法
+
+**按文体给社科研究框架图定框数预算、删掉过度建造，再用 PowerPoint 原生「一框一线」画成可编辑的图。**
+
+**An agent skill for drawing social-science framework diagrams by genre: set a box budget, cut overbuilt structure, then build native, editable PowerPoint box-and-line figures.**
+
+[![Release v0.2.0](https://img.shields.io/badge/release-v0.2.0-2ea44f)](https://github.com/lzhs1995/yang-ppt-framework/releases/tag/v0.2.0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
-[![Status: v0.2 multi-genre (25 projects)](https://img.shields.io/badge/Status-v0.2_multi--genre_(25_projects)-2ea44f)](#保真度盲评与跨项目演进--fidelity-benchmark)
-[![Quality Check: 15/15 Passed](https://img.shields.io/badge/Quality_Check-15%2F15_Passed-blue)](SKILL.md)
-[![Agents: Claude Code | Codex | Gemini CLI](https://img.shields.io/badge/Agents-Claude_Code_%7C_Codex_%7C_Gemini_CLI-6f42c1)](#快速安装--quick-install)
+[![Agent skill: SKILL.md](https://img.shields.io/badge/agent_skill-SKILL.md-6f42c1)](SKILL.md)
+![.pptx output: OfficeCLI](https://img.shields.io/badge/.pptx_output-OfficeCLI-555)
+
+[看视频 Demo](#demo) · [快速安装 Install](#quick-install) · [不做什么 Boundaries](#boundaries) · [自检 Check](#check)
+
+<img src="assets/hero.svg" alt="示意图：左侧按文体分流，G1 期刊机制图有字框中位数 21，G3 专著概念小图形状中位数 8，G4b 重大标书整页竖图 99–156 个形状；右侧两个 p:sp 框由一条 p:cxnSp 原生连接符相连" width="900">
+
+</div>
 
 > **How I (Ruipeng Lu) draw research framework diagrams for Prof. Yang Juhua across journal articles, monographs, major grants, and special sociological topologies: genre-aware diagramming thinking, anti-overbuilding discipline & native PowerPoint box-and-line (`一框一线`) craft.**
 >
@@ -11,11 +25,24 @@
 >
 > **v0.2 语料覆盖 `25` 个非封存项目**（`[P01]`–`[P07]`、`[P09]`–`[P18]`、`[P20]`–`[P21]`、`[P24]`–`[P28]`、`[P30]`，共 `53` 份 `.pptx`、`783` 页幻灯片、`29,992` 个原生形状 `p:sp` 与 `8,287` 条原生连接符 `p:cxnSp` `[P01/F02/S1]`、`[P18/F04/S17]`；按 `6` 大上位类别 `G1`–`G6`、含 `9` 个互斥子类做跨文件同源去重后为 **`82` 条独立框图演化链**，名册见 `references/sources/corpus-index.md` 第三节），针对性校准了 `v0.1` 单一重大投标书规则跨文体过拟合的局限（归纳）。
 
----
+<a id="demo"></a>
+
+## 视频 | Demo
+
+<a href="https://www.youtube.com/watch?v=Vth0ChlOHFw"><img src="https://i.ytimg.com/vi/Vth0ChlOHFw/maxresdefault.jpg" alt="一张研究架构图怎么改稿？从关系追问到 PPT 一框一线" width="560"></a>
+<br><sub>一张研究架构图怎么改稿？从关系追问到 PPT 一框一线 · Revising a Research Diagram（1:20）· 英文 / 繁体中文字幕</sub>
 
 [看案例 C02 的两版图稿怎么改](https://www.youtube.com/watch?v=Vth0ChlOHFw)：卢瑞鹏执笔的课题图把「经验分析」改为「经验论证」，视频另用 officecli 生成的公开 PPT 示例，展示一条连接符如何绑定两个框。
 
 [Compare the two versions of case C02](https://www.youtube.com/watch?v=Vth0ChlOHFw) to see why “empirical analysis” became “empirical argument” in the project diagram Ruipeng Lu drew, then inspect a connector in a separate PowerPoint example made with officecli.
+
+## 为什么用 | Why use it
+
+| 没有它 | 有了它 |
+|---|---|
+| AI 画图落入通用美工腔：彩色渐变圆角框、微软雅黑小字、底部万金油方法条、模糊位图截图。 | 按文体定版面：`G1` 期刊机制图默认 `noFill` 黑白框加 `16–22pt` 宋体，不设右侧方法泳道。 |
+| 把重大课题投标书的「百框三纵栏竖卷」搬进单篇期刊论文或专著小图。 | 动笔前先过「文体与图类分流器」定框数预算：`G1` 有字框中位 `21`，百框竖卷与方法泳道只留给 `G4b` 重大标书。 |
+| 图是截图或位图，改一个字就得整张重做。 | 用 PowerPoint 原生形状 `p:sp` 与双端绑定的连接符 `p:cxnSp` 落地，单形状一体成框；`.pptx` 直出的图可以在 PowerPoint 里直接改。 |
 
 ## 项目定位与 v0.2 核心升级 | Overview & Key Upgrades
 
@@ -40,9 +67,17 @@
 
 ---
 
+<a id="quick-install"></a>
+
 ## 快速安装 | Quick Install
 
-支持 **Claude Code**、**Codex CLI**、**Gemini CLI / Antigravity** 以及多端共享的 `~/.agents/skills/` 目录：
+**交给 agent | Ask your agent**（先在对话里附上要改的图）
+
+> 把 https://github.com/lzhs1995/yang-ppt-framework 克隆到 `~/.agents/skills/yang-ppt-framework`，读它的 SKILL.md，然后告诉我这张图属于 `G1`–`G6` 哪一类、框数预算是多少。
+
+**手动安装 | Manual install**
+
+可装进 **Claude Code**、**Codex CLI**、**Gemini CLI / Antigravity** 的 skills 目录，或多端共享的 `~/.agents/skills/` 目录：
 
 ```bash
 # 1. 克隆仓库到共享 skills 目录
@@ -55,6 +90,10 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.claude/skills/yang-ppt-framework
 ln -sfn ~/.agents/skills/yang-ppt-framework ~/.codex/skills/yang-ppt-framework
 ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 ```
+
+`ln -sfn` 会替换同名的已有链接，执行前先看一下这三个目录里有没有同名技能。客户端是否实际加载了技能，要在各客户端里确认；[`FIDELITY.md`](FIDELITY.md) 的盲评直接调用模型接口，不经 agent 外壳，不能证明某个客户端会自动加载。
+
+`v0.2.0` release 之后，`main` 新增了 [Word 转 PPTX 实战手册](docs/WORD_TO_PPTX_PLAYBOOK.md)，`SKILL.md` 未变；上面的命令克隆的是 `main`。
 
 > 若需启用第②层直出原生可编辑 `.pptx` 的能力，请确保本机已安装 [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)（仅使用第①层构图、审图或输出 Mermaid/SVG 时无需安装）。
 
@@ -94,6 +133,19 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 
 ---
 
+<a id="boundaries"></a>
+
+## 不做什么 | Boundaries
+
+- 按设计不在一般性对话中自动触发，只在提到上面的口令时激活。
+- 不代表杨菊华老师本人的观点；记录的是执笔人的画法与审改响应规律。
+- 仓库不含原始业务文档；第三方协作账号均已化名，未署名的审改框标为「批注（推定）」。
+- 只用第①层（构图、审图、Mermaid/SVG）不需要 OfficeCLI；直出 `.pptx` 需要另装 OfficeCLI，本仓不附带。
+- 技能不是在所有模型上都更好：在 `GPT-6.2-Astra`（高推理档）上，三版技能仍弱于裸答（精简版 `4:16`），见 [`FIDELITY.md`](FIDELITY.md)。
+- 部分版面规则来自很少的样本，表中标了「样本少」（如 `G4b` 重大标书 `n=6`、专著清样 `n=1`）。
+
+---
+
 ## 目录结构 | Repository Structure
 
 ```text
@@ -104,6 +156,8 @@ yang-ppt-framework/
 ├── CHANGELOG.md                       # 版本演进日志
 ├── LICENSE                            # MIT 开源许可证
 ├── .gitignore                         # Git 忽略规则
+├── docs/
+│   └── WORD_TO_PPTX_PLAYBOOK.md       # 从 Word 课题申报书到原生「一框一线」PPTX 的实战手册
 ├── examples/
 │   └── demo_yang_framework.pptx       # 用 officecli 生成的原生「一框一线」可编辑示例 PPTX
 └── references/
@@ -121,11 +175,26 @@ yang-ppt-framework/
 
 - **为什么从 `v0.1.1` 升级到 `v0.2`**：`v0.1.1` 的规则全部提炼自单一重大投标书项目 `[P18]`。在项目内封存题复评中，带技能组以 `3/6`（细节分 `17.0/30`）优于裸答组 `1/6`（细节分 `9.0/30`，详见 [`FIDELITY.md`](FIDELITY.md)）；但在随后的跨项目多文体封存盲评基线中，`v0.1.1` 带技能组核对点得分为 `22/40`、裸答组为 `24/40`，独立评委 `20` 次判断里仅 `3` 次认为带技能更接近作者做法、`16` 次认为裸答更接近——原因正是单项目归纳出的「百框竖版 + 方法泳道」规则被误推到了期刊论文、专著小图与特殊拓扑上。
 - **`v0.2` 的校准路径（归纳）**：基于 `25` 个非封存项目（按 `6` 大上位类别 `G1`–`G6`、含 `9` 个互斥子类归并共 `82` 条去重演化链，见 `references/sources/corpus-index.md` 第三节）的实测事实库，将百框竖卷与右侧方法泳道收窄回 `G4b` 重大标书路线图档位（`n=6` `[P18/F04]`，样本少），新增文体分流器、反过度建造纪律、专著四级体量与清样删图（`n=1` `[P30/F03]`，样本少）、短表功能色及多元特殊拓扑规制，并对定量陈述建立事实编号映射。
-- **`v0.2.0` 跨项目双模型盲评与精简定版**：在 5 个整项目封存题上，全仓带事实编号陈述经门审核对**判错 `0`、泄题命中 `0`**；在 `GPT-6-Astra` 上精简版 `v0.2-lean`（`29,879 B`，约 `12.6K` token）以 `13:7` 胜裸答（吻合均分 `4.65:3.75`）并消除了全量版内部编号外泄，而在高推理档 `GPT-6.2-Astra` 上三版技能仍弱于裸答（精简版 `4:16`），完整双模型对评数据与局限说明公开于 [`FIDELITY.md`](FIDELITY.md)。
+- **`v0.2.0` 跨项目双模型盲评与精简定版**：在 5 个整项目封存题上，技能正文和 references 里 `593` 条带事实编号的陈述经门审核对**判错 `0`**，门审对技能仓库跑泄题检查**命中 `0`**；在 `GPT-6-Astra` 上精简版 `v0.2-lean`（`29,879 B`，约 `12.6K` token）以 `13:7` 胜裸答（吻合均分 `4.65:3.75`）并消除了全量版内部编号外泄，而在高推理档 `GPT-6.2-Astra` 上三版技能仍弱于裸答（精简版 `4:16`），完整双模型对评数据与局限说明公开于 [`FIDELITY.md`](FIDELITY.md)。
 
-本地运行女娲结构与证据质检命令：
+<a id="check"></a>
+
+## 自检 | Check
+
+用女娲（[nuwa-skill](https://github.com/alchaincyf/nuwa-skill)）的结构与证据质检脚本检查本仓。脚本不在本仓，下面的路径假定女娲装在 `~/.agents/skills/huashu-nuwa`：
+
 ```bash
 python3 ~/.agents/skills/huashu-nuwa/scripts/quality_check.py ./
+```
+
+它查的是必备件「有没有」，不评判画得好不好。2026-12-05 用本机所装版本对 `fb883d7` 运行，退出码 `0`，结尾如下（`✓` 项和 `→` 提示行从略）：
+
+```text
+  ! 招式：5 个，其中没带出处的：…
+  ! 案例索引：24 张卡，没进索引的：C02、C03、C04、C05、C06、C07
+  ! 申报：缺：先验偏向、什么会推翻结论
+--------------------------------------------------------
+必备件齐了，有 3 项提醒。接下来做验证阶段的三项测试。
 ```
 
 ---
@@ -133,6 +202,15 @@ python3 ~/.agents/skills/huashu-nuwa/scripts/quality_check.py ./
 ## 实战手册 | End-to-End Playbook
 
 - **[从 Word 课题申报书到原生「一框一线」PPTX 及人机协同精修实战手册（`docs/WORD_TO_PPTX_PLAYBOOK.md`）](docs/WORD_TO_PPTX_PLAYBOOK.md)**：涵盖新课题申报书 `.docx` 到可编辑 `.pptx` 再回嵌 Word 的四步标准流、3 套分档位直出提示词模板（`G4b` / `G4c`·`G1` / `G4a`），以及针对画布红字批注、Word 批注/修订与口头反馈的人机协同迭代修改规程。
+
+---
+
+## 相关项目 | Related projects
+
+- [thesis-refiner](https://github.com/lzhs1995/thesis-refiner)：以证据追溯精炼实证论文，用 NotebookLM 审阅冻结的 PDF 并在本地核验；也能从已核版本派生答辩幻灯片。
+- [officecli-word-revision](https://github.com/lzhs1995/officecli-word-revision)：学术 Word 修订、论文格式检查与 Zotero 域保留。
+- [academic-llm-wiki](https://github.com/lzhs1995/academic-llm-wiki)：多个 agent 共用的 Obsidian 研究知识库，附引用与链接校验器。
+- [RUC-thesisdown](https://github.com/lzhs1995/RUC-thesisdown)：规划中的人大 bookdown 论文模板，尚无模板源码。
 
 ---
 
