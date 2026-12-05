@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- asset:pending assets/logo.svg assets/hero.svg -->
+<img src="assets/logo.svg" alt="yang-ppt-framework 标志：两个框由一条连接线相连" width="80">
 
 # yang-ppt-framework · 我给杨老师画图的方法
 
@@ -15,6 +15,8 @@
 
 [看视频 Demo](#demo) · [快速安装 Install](#quick-install) · [不做什么 Boundaries](#boundaries) · [自检 Check](#check)
 
+<img src="assets/hero.svg" alt="示意图：左侧按文体分流，G1 期刊机制图有字框中位数 21，G3 专著概念小图形状中位数 8，G4b 重大标书整页竖图 99–156 个形状；右侧两个 p:sp 框由一条 p:cxnSp 原生连接符相连" width="900">
+
 </div>
 
 > **How I (Ruipeng Lu) draw research framework diagrams for Prof. Yang Juhua across journal articles, monographs, major grants, and special sociological topologies: genre-aware diagramming thinking, anti-overbuilding discipline & native PowerPoint box-and-line (`一框一线`) craft.**
@@ -28,7 +30,7 @@
 ## 视频 | Demo
 
 <a href="https://www.youtube.com/watch?v=Vth0ChlOHFw"><img src="https://i.ytimg.com/vi/Vth0ChlOHFw/maxresdefault.jpg" alt="一张研究架构图怎么改稿？从关系追问到 PPT 一框一线" width="560"></a>
-<br><sub>一张研究架构图怎么改稿？从关系追问到 PPT 一框一线 · Revising a Research Diagram（1:20）· English / 繁體中文字幕</sub>
+<br><sub>一张研究架构图怎么改稿？从关系追问到 PPT 一框一线 · Revising a Research Diagram（1:20）· 英文 / 繁体中文字幕</sub>
 
 [看案例 C02 的两版图稿怎么改](https://www.youtube.com/watch?v=Vth0ChlOHFw)：卢瑞鹏执笔的课题图把「经验分析」改为「经验论证」，视频另用 officecli 生成的公开 PPT 示例，展示一条连接符如何绑定两个框。
 
@@ -40,7 +42,7 @@
 |---|---|
 | AI 画图落入通用美工腔：彩色渐变圆角框、微软雅黑小字、底部万金油方法条、模糊位图截图。 | 按文体定版面：`G1` 期刊机制图默认 `noFill` 黑白框加 `16–22pt` 宋体，不设右侧方法泳道。 |
 | 把重大课题投标书的「百框三纵栏竖卷」搬进单篇期刊论文或专著小图。 | 动笔前先过「文体与图类分流器」定框数预算：`G1` 有字框中位 `21`，百框竖卷与方法泳道只留给 `G4b` 重大标书。 |
-| 图是截图或组合图，改一个字就要重画。 | 用 PowerPoint 原生形状 `p:sp` 与双端绑定的连接符 `p:cxnSp` 落地，单形状一体成框，图可以直接编辑。 |
+| 图是截图或位图，改一个字就得整张重做。 | 用 PowerPoint 原生形状 `p:sp` 与双端绑定的连接符 `p:cxnSp` 落地，单形状一体成框；`.pptx` 直出的图可以在 PowerPoint 里直接改。 |
 
 ## 项目定位与 v0.2 核心升级 | Overview & Key Upgrades
 
@@ -69,7 +71,7 @@
 
 ## 快速安装 | Quick Install
 
-**交给 agent | Ask your agent**
+**交给 agent | Ask your agent**（先在对话里附上要改的图）
 
 > 把 https://github.com/lzhs1995/yang-ppt-framework 克隆到 `~/.agents/skills/yang-ppt-framework`，读它的 SKILL.md，然后告诉我这张图属于 `G1`–`G6` 哪一类、框数预算是多少。
 
@@ -90,6 +92,8 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 ```
 
 `ln -sfn` 会替换同名的已有链接，执行前先看一下这三个目录里有没有同名技能。客户端是否实际加载了技能，要在各客户端里确认；[`FIDELITY.md`](FIDELITY.md) 的盲评直接调用模型接口，不经 agent 外壳，不能证明某个客户端会自动加载。
+
+`v0.2.0` release 之后，`main` 新增了 [Word 转 PPTX 实战手册](docs/WORD_TO_PPTX_PLAYBOOK.md)，`SKILL.md` 未变；上面的命令克隆的是 `main`。
 
 > 若需启用第②层直出原生可编辑 `.pptx` 的能力，请确保本机已安装 [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)（仅使用第①层构图、审图或输出 Mermaid/SVG 时无需安装）。
 
@@ -133,7 +137,7 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 
 ## 不做什么 | Boundaries
 
-- 不在一般性对话中自动触发，只在提到上面的口令时激活。
+- 按设计不在一般性对话中自动触发，只在提到上面的口令时激活。
 - 不代表杨菊华老师本人的观点；记录的是执笔人的画法与审改响应规律。
 - 仓库不含原始业务文档；第三方协作账号均已化名，未署名的审改框标为「批注（推定）」。
 - 只用第①层（构图、审图、Mermaid/SVG）不需要 OfficeCLI；直出 `.pptx` 需要另装 OfficeCLI，本仓不附带。
