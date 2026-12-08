@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="860" viewBox="0 0 1460 860">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/></marker><marker id="ah-dark" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2937"/></marker><marker id="ah-grey" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15803d"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker><marker id="ah-purple" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7c3aed"/></marker></defs>
+<rect width="1460" height="860" fill="#ffffff"/>
+<text x="30" y="36" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827" text-anchor="start">yang-ppt-framework 结构与出图路线（main 846a606）</text>
+<text x="30" y="60" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#4b5563" text-anchor="start">仓库是给 Agent 读的技能文件和参考资料，没有常驻服务。只构图、审图时不需要 OfficeCLI；直出 .pptx 时按实战手册调用它。</text>
+<rect x="40" y="84" width="520" height="70" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5"/>
+<text x="54" y="110" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">研究者</text>
+<text x="54" y="132" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">给出研究问题和文体，附上原文（.docx）或旧图</text>
+<rect x="660" y="84" width="760" height="70" rx="8" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5"/>
+<text x="674" y="110" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">Agent · Claude Code、Codex、Gemini CLI 等</text>
+<text x="674" y="132" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">从 skills 目录加载本技能；提到「一框一线」「用我给杨老师画图的方法」等口令时启用</text>
+<rect x="40" y="190" width="420" height="100" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="60" cy="211" r="12" fill="#15803d"/>
+<text x="60" y="215.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="80" y="216" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">文体与图类分流器</text>
+<text x="54" y="238" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">SKILL.md · 第一步</text>
+<text x="54" y="257" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">G1–G6 六类、9 个互斥子类，82 条去重演化链</text>
+<text x="54" y="276" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">定框数预算、宽高比、字号、是否设方法栏</text>
+<rect x="40" y="330" width="420" height="100" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="60" cy="351" r="12" fill="#15803d"/>
+<text x="60" y="355.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="80" y="356" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">第①层 通用构图思维</text>
+<text x="54" y="378" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">SKILL.md · 双层解耦</text>
+<text x="54" y="397" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">先分流再剥离：进表、进统计图或进框图</text>
+<text x="54" y="416" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">短词对仗压缩；输出构图方案或审图意见</text>
+<rect x="40" y="470" width="420" height="119" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="60" cy="491" r="12" fill="#15803d"/>
+<text x="60" y="495.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="80" y="496" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">第②层 PPT 物理落地</text>
+<text x="54" y="518" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">SKILL.md · 双层解耦</text>
+<text x="54" y="537" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">33.87×19.05 cm 宽屏，按 Word 版心折算字号</text>
+<text x="54" y="556" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">宋体与 Times New Roman，默认 noFill 黑白框</text>
+<text x="54" y="575" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">传导用 p:cxnSp 连接符，归拢用 p:sp 括号</text>
+<rect x="40" y="640" width="420" height="100" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="60" cy="661" r="12" fill="#6d28d9"/>
+<text x="60" y="665.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+<text x="80" y="666" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">公开示例</text>
+<text x="54" y="688" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">examples/demo_yang_framework.pptx</text>
+<text x="54" y="707" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">officecli 生成：25 个 p:sp、15 根 p:cxnSp</text>
+<text x="54" y="726" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">无位图、无组合，可在 PowerPoint 里直接改</text>
+<rect x="500" y="180" width="420" height="430" rx="12" fill="#faf5ff" stroke="#6d28d9" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="516" y="204" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5b21b6" text-anchor="start">references/（SKILL.md 按需读取）</text>
+<rect x="520" y="220" width="380" height="100" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="540" cy="241" r="12" fill="#6d28d9"/>
+<text x="540" y="245.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="560" y="246" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">案例卡</text>
+<text x="534" y="268" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">references/casebook.md</text>
+<text x="534" y="287" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">C01–C24：过程稿与定稿对照</text>
+<text x="534" y="306" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">删了哪些框线、为什么改</text>
+<rect x="520" y="350" width="380" height="100" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="540" cy="371" r="12" fill="#6d28d9"/>
+<text x="540" y="375.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="560" y="376" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">原话与审改样本</text>
+<text x="534" y="398" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">references/voice.md</text>
+<text x="534" y="417" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">V01–V18：图面词组、批注（推定）</text>
+<text x="534" y="436" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">Word 审稿批注与修订手迹</text>
+<rect x="520" y="480" width="380" height="100" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="540" cy="501" r="12" fill="#6d28d9"/>
+<text x="540" y="505.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="560" y="506" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">语料索引</text>
+<text x="534" y="528" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">references/sources/corpus-index.md</text>
+<text x="534" y="547" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">25 个非封存项目、107 个文件</text>
+<text x="534" y="566" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">82 条去重演化链与代表页</text>
+<rect x="960" y="190" width="460" height="138" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="980" cy="211" r="12" fill="#6d28d9"/>
+<text x="980" y="215.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<text x="1000" y="216" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">Word 转 PPTX 实战手册</text>
+<text x="974" y="238" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">docs/WORD_TO_PPTX_PLAYBOOK.md</text>
+<text x="974" y="257" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">Step 1 读 .docx：文体分流、剥离、抽词</text>
+<text x="974" y="276" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">Step 2 按版心净宽 W_doc 折算字号与包络</text>
+<text x="974" y="295" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">Step 3 officecli batch 建形状和连接符并校验</text>
+<text x="974" y="314" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">Step 4 导出 .emf，回嵌 Word 并锁定图题</text>
+<rect x="960" y="380" width="460" height="119" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+<circle cx="980" cy="401" r="12" fill="#c2410c"/>
+<text x="980" y="405.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">9</text>
+<text x="1000" y="406" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">OfficeCLI（外部，另装）</text>
+<text x="974" y="428" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">officecli</text>
+<text x="974" y="447" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">view · get · query 读取 .docx</text>
+<text x="974" y="466" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">create · set · add · batch 写 .pptx</text>
+<text x="974" y="485" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">validate · view issues · view screenshot 检查</text>
+<rect x="960" y="550" width="460" height="81" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="980" cy="571" r="12" fill="#6d28d9"/>
+<text x="980" y="575.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">10</text>
+<text x="1000" y="576" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">原生可编辑 .pptx</text>
+<text x="974" y="598" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">proposal_framework.pptx</text>
+<text x="974" y="617" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">单形状成框，连接符两端绑定到框</text>
+<rect x="960" y="680" width="460" height="81" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="980" cy="701" r="12" fill="#6d28d9"/>
+<text x="980" y="705.5" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">11</text>
+<text x="1000" y="706" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827" text-anchor="start">回嵌后的 Word</text>
+<text x="974" y="728" font-family="Menlo, Consolas, PingFang SC, Hiragino Sans GB, Microsoft YaHei, monospace" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">proposal.docx</text>
+<text x="974" y="747" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="normal" fill="#1f2937" text-anchor="start">插入 .emf，宽度对齐版心，图题与图同页</text>
+<path d="M 560 119 L 660 119" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="610" y="111" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="middle">提问、附原文</text>
+<path d="M 700 154 L 700 172 L 250 172 L 250 190" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="475" y="166" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="middle">读 SKILL.md</text>
+<path d="M 250 290 L 250 330" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="260" y="315" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">按档位</text>
+<path d="M 250 430 L 250 470" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="260" y="455" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">要出 .pptx 时</text>
+<path d="M 500 260 L 460 260" fill="none" stroke="#374151" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<path d="M 1190 154 L 1190 190" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="1200" y="177" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">出 .pptx 时照手册做</text>
+<path d="M 1190 328 L 1190 380" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="1200" y="358" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">调用</text>
+<path d="M 1190 499 L 1190 550" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="1200" y="529" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">写入</text>
+<path d="M 1190 631 L 1190 680" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="1200" y="660" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="start">导出 .emf 后 officecli add 插图</text>
+<path d="M 960 720 L 940 720 L 940 440 L 960 440" fill="none" stroke="#374151" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="932" y="652" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#374151" text-anchor="end" font-style="italic">读原文</text>
+<rect x="40" y="810" width="22" height="16" rx="3" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="70" y="823" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">技能规则（SKILL.md）</text>
+<rect x="230.40625" y="810" width="22" height="16" rx="3" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"/>
+<text x="260.40625" y="823" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">外部工具</text>
+<rect x="334.40625" y="810" width="22" height="16" rx="3" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="364.40625" y="823" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">参考资料与文件</text>
+<rect x="477.40625" y="810" width="22" height="16" rx="3" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.5"/>
+<text x="507.40625" y="823" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">人与 Agent</text>
+<path d="M 598.578125 818 L 634.578125 818" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="642.578125" y="823" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">调用 / 写入</text>
+<path d="M 729.390625 818 L 765.390625 818" stroke="#374151" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="773.390625" y="823" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start">结果 / 读取</text>
+</svg>

@@ -13,7 +13,7 @@
 [![Agent skill: SKILL.md](https://img.shields.io/badge/agent_skill-SKILL.md-6f42c1)](SKILL.md)
 ![.pptx output: OfficeCLI](https://img.shields.io/badge/.pptx_output-OfficeCLI-555)
 
-[看视频 Demo](#demo) · [快速安装 Install](#quick-install) · [不做什么 Boundaries](#boundaries) · [自检 Check](#check)
+[看视频 Demo](#demo) · [功能 Features](#features) · [架构 Architecture](#architecture) · [快速安装 Install](#quick-install) · [不做什么 Boundaries](#boundaries) · [自检 Check](#check) · [相关项目 Related](#related-projects)
 
 <img src="assets/hero.svg" alt="示意图：左侧按文体分流，G1 期刊机制图有字框中位数 21，G3 专著概念小图形状中位数 8，G4b 重大标书整页竖图 99–156 个形状；右侧两个 p:sp 框由一条 p:cxnSp 原生连接符相连" width="900">
 
@@ -64,6 +64,40 @@
 - **7 类场景 18 组原话与审改记录样本（`references/voice.md`，`V01`–`V18`）**：按 `references/voice.md` 结构收录图面四字格词组、幻灯片原页批注（推定）、Word 审稿批注与修订手迹及统稿交接记录。
 - **全量事实溯源底座（`references/sources/corpus-index.md` & `references/fact_claims.jsonl`）**：索引全部 `25` 个非封存项目的 `107` 个文件与 `82` 条去重演化链名册，并将技能陈述逐条映射至事实库主键。
 - **可编辑示例（`examples/demo_yang_framework.pptx`）**：用 `officecli` 生成的零位图原生形状与连接符示例。
+
+<a id="features"></a>
+
+## 功能 | Features
+
+<p align="center"><img src="assets/features-overview.png" width="100%" alt="图 1：演示片的六个场景。1 案例 C02 初稿 S04 的「经验分析」到定稿 S10 改为「经验论证」；2 定稿删去 Why、What、How 英文括注；3 定稿三列：认识阶段、论证性质、子课题；4 沿中栏经验论证追到子课题二、三、四；5 仓库示例 demo_yang_framework.pptx；6 slide1.xml 里连接符起点 100003、终点 100006"></p>
+
+图 1 取自演示片的六个场景，编号对应下列各项。1–4 按公开案例 C02 的摘录排版；5–6 是 LibreOffice 渲染的 `examples/demo_yang_framework.pptx`（与 `main` 上的文件 SHA-256 相同），连接符端点是命令实测输出。
+
+1. **改稿前后对照。** 案例卡把过程稿和定稿放在一起读。案例 C02 初稿第 4 页中列写「经验分析」，定稿第 10 页改成与「理论论证」对仗的「经验论证」（[`references/casebook.md`](references/casebook.md)）。
+2. **删去讲义式脚手架。** 同一案例的定稿删去左列「（Why）」「（What）」「（How）」三处英文括注。
+3. **按论证结构排版。** 定稿改用三列横向阶梯：左列认识阶段，中列论证性质，右列子课题。
+4. **从图上追出承接关系。** 沿中列的「经验论证」往右读，能找到共同承接它的子课题二、三、四。
+5. **原生可编辑的 PPTX。** [`examples/demo_yang_framework.pptx`](examples/demo_yang_framework.pptx) 用 officecli 生成，有 25 个 `p:sp` 形状和 15 根 `p:cxnSp` 连接符，没有位图和组合，在 PowerPoint 里能逐框修改。
+6. **连接符两端绑在框上。** 示例里从「提出问题」到「经验论证」的连接符，在 `slide1.xml` 里起点是 `stCxn id="100003"`，终点是 `endCxn id="100006"`。
+
+图里没有拍到的：
+
+- **文体与图类分流器。** [`SKILL.md`](SKILL.md) 第一步按 `G1`–`G6` 六类、9 个互斥子类，先定框数预算、宽高比、字号和是否设方法栏。例如 `G1` 期刊机制图有字框中位 `21`，百框竖卷只留给 `G4b` 重大标书。
+- **反过度建造。** 按原文真实信息量设框，清单和数据先剥进表格或统计图。
+- **Word 转 PPTX 实战手册。** [`docs/WORD_TO_PPTX_PLAYBOOK.md`](docs/WORD_TO_PPTX_PLAYBOOK.md) 分四步：读 `.docx` 并分流，按版心净宽折算字号，用 `officecli batch` 建形状和连接符并校验，导出 `.emf` 回嵌 Word。
+
+<a id="architecture"></a>
+
+## 架构 | Architecture
+
+<p align="center"><a href="assets/architecture.svg"><img src="assets/architecture.png" width="100%" alt="图 2：yang-ppt-framework 结构。左列是 SKILL.md 的文体与图类分流器、第①层通用构图思维、第②层 PPT 物理落地和公开示例 PPTX；中列是按需读取的 references/casebook.md、voice.md 与 sources/corpus-index.md；右列是 Word 转 PPTX 实战手册、外部的 OfficeCLI、原生 .pptx 和回嵌后的 Word"></a></p>
+
+图 2 按 `main` 上的文件绘制，每个方框都是仓库里的真实文件或外部程序。实线表示调用或写入，虚线表示读取。仓库没有常驻服务。
+
+- **构图与审图（1 → 2，4–6）。** Agent 读 `SKILL.md`，先过分流器定档位，再按第①层给出构图方案或审图意见。遇到具体问题时，按需读 `references/` 里的案例卡、原话与审改样本和语料索引。
+- **直出 `.pptx`（3、7 → 9 → 10）。** 需要可编辑的 PPT 时，第②层给出画布、字号、字体和连接符规则，Agent 按实战手册调用 OfficeCLI 写入原生形状和连接符，再用 `officecli validate` 检查。
+- **回嵌 Word（10 → 11）。** 定稿在 PowerPoint 里导出为 `.emf`，再用 `officecli add --type image` 插回 `.docx` 的目标段落，宽度对齐版心，图题与图同页。
+- **公开示例（8）。** `examples/demo_yang_framework.pptx` 是用 officecli 生成的示例，图 1 的 5、6 两格用的就是它。
 
 ---
 
@@ -205,7 +239,22 @@ python3 ~/.agents/skills/huashu-nuwa/scripts/quality_check.py ./
 
 ---
 
+<a id="related-projects"></a>
+
 ## 相关项目 | Related projects
+
+<p align="center"><a href="assets/related-projects.svg"><img src="assets/related-projects.png" width="100%" alt="图 3：yang-ppt-framework 与相关项目。iOfficeAI/OfficeCLI 是直出 .pptx 时调用的可选依赖，alchaincyf/nuwa-skill 是蒸馏与盲评流程的方法来源；本仓不是 fork，没有复制这些项目的代码或文件"></a></p>
+
+图 3 与下表的星数、许可证和最近提交于 2026-12-09 00:48（台北时间）用 GitHub API 查询，最近提交指默认分支最新提交的时间。本仓不是 fork（GitHub `fork` 字段为 false），没有复制下列项目的代码或文件。
+
+| 项目 | 关系 | 许可证 | ★ / 最近提交 | 共同点 | 差异 |
+| --- | --- | --- | --- | --- | --- |
+| [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 可选运行依赖（第②层与实战手册） | Apache-2.0 | 33,844 / 2026-12-08 | 本仓的示例 PPTX 和手册里的命令都用它写原生形状和两端绑定的连接符 | OfficeCLI 是通用的 Office 文档命令行工具。本仓决定画什么（文体档位、框数、排布），再把形状和连接符交给它写；本仓不附带 OfficeCLI |
+| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 方法来源 | MIT | 40,014 / 2026-12-08 | 本仓按它的「更新与升级」流程整理，招式、案例、常见误读的结构和封存盲评（`FIDELITY.md`）沿用它的方法；自检用它的 `quality_check.py` | nuwa-skill 是把任意人物的做法蒸馏成技能的通用工具。本仓是其中一份具体技能，内容来自作者自己的图稿和审改记录 |
+
+核对来源：[OfficeCLI 的 connector 分派](https://github.com/iOfficeAI/OfficeCLI/blob/95b66e3392a33ec6150cbb2a18b2efaa99cabf76/src/officecli/Handlers/Pptx/PowerPointHandler.Add.cs#L77) 与[两端绑定](https://github.com/iOfficeAI/OfficeCLI/blob/95b66e3392a33ec6150cbb2a18b2efaa99cabf76/src/officecli/Handlers/Pptx/PowerPointHandler.Add.Misc.cs#L214-L223) · [nuwa-skill 的「更新与升级」](https://github.com/alchaincyf/nuwa-skill/blob/d9ae8e58dfbe42584b7d06684361ddd0061adafb/SKILL.md#L210-L216) 与 [quality_check.py 用法](https://github.com/alchaincyf/nuwa-skill/blob/d9ae8e58dfbe42584b7d06684361ddd0061adafb/SKILL.md#L68) · 本仓 [实战手册 Step 3](docs/WORD_TO_PPTX_PLAYBOOK.md)。
+
+同作者的其他项目：
 
 - [thesis-refiner](https://github.com/lzhs1995/thesis-refiner)：以证据追溯精炼实证论文，用 NotebookLM 审阅冻结的 PDF 并在本地核验；也能从已核版本派生答辩幻灯片。
 - [officecli-word-revision](https://github.com/lzhs1995/officecli-word-revision)：学术 Word 修订、论文格式检查与 Zotero 域保留。
@@ -222,4 +271,4 @@ python3 ~/.agents/skills/huashu-nuwa/scripts/quality_check.py ./
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright (c) 2026 Ruipeng Lu.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Ruipeng Lu. See [NOTICE](NOTICE) for third-party software and image sources.
