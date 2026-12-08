@@ -1,0 +1,23 @@
+yang-ppt-framework
+Copyright (c) 2026 Ruipeng Lu
+
+本仓库以 MIT 许可发布，全文见 LICENSE。
+
+本仓库不包含第三方程序的代码或二进制：
+
+- OfficeCLI（https://github.com/iOfficeAI/OfficeCLI，Apache License 2.0）：直出 .pptx 和回嵌
+  Word 时由使用者另行安装。examples/demo_yang_framework.pptx 是用 officecli 生成的示例文件。
+- nuwa-skill（https://github.com/alchaincyf/nuwa-skill，MIT）：本技能按它的「更新与升级」流程
+  整理，自检用它的 scripts/quality_check.py；该脚本不在本仓库中，也没有复制其文件。
+
+案例与语料：仓库不含原始业务文档；第三方协作账号均已化名，未署名的审改框标为「批注（推定）」。
+记录的是执笔人的画法与审改响应规律，不代表杨菊华老师本人的观点。
+
+README 图片来源：
+
+- assets/features-overview.png：演示片《一张研究架构图怎么改稿？从关系追问到 PPT 一框一线》
+  （https://www.youtube.com/watch?v=Vth0ChlOHFw）的六个场景帧，只做缩放和标注。
+  第 1–4 格按公开案例 C02 的摘录排版；第 5–6 格是 LibreOffice 渲染的
+  examples/demo_yang_framework.pptx。
+- assets/architecture.svg/.png、assets/related-projects.svg/.png：按本仓文件为 README 绘制。
+- assets/logo.svg、assets/hero.svg：本仓原有图片。
