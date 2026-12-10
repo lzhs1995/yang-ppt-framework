@@ -5,6 +5,17 @@ All notable changes to `yang-ppt-framework` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0] - 2026-12-11
+
+### 新增
+- **2026 重大标书全流程定标与终稿黄金基准（`references/golden-2026-nsfc-finals.md`）**：固化 `[P31]` `6` 页整页技术路线图（`27.00 × 32.40 cm`）与 `13` 页章内机制图（`27.00 × 16.20 cm`）实测参数指纹，确立面向 `14.80 cm` Word 版心的 **`{18.7, 16.4}pt` 两级字号、全 `#000000` 纯黑、`宋体 + Times New Roman`** 铁律及局部次级标题降级（`16.4pt` 粗体）规则。
+- **不缩字号纵向压扁三板斧与五套「以图代文」原生母题（`C25–C27`）**：沉淀拉满 `26.8 cm` 横向利用、`lIns/tIns/rIns/bIns=0` 零内边距及 `spc="-20"~"-185"` 负字距消行技巧（实测压减 Word 占高 `32.8%–43.0%`）；建立天平翘板、同心嵌套、三环韦恩、上链下框与总分剪影前后呼应母题，并明确“原版简练方法栏不动”纠偏原则。
+- **`12-05` 终稿微雕与隔字符四级规范（`C28`）**：系统化沉淀并列空格清零改紧贴 `·`、**跨行并列行尾补 `·`**、生命历程开放起止 `- … +`、`⇄` 拆独立小框、删碎分隔线、`“十五五”` 加中文双引号及五维固定词序。
+- **实战案例 `C25`–`C28` 与手册第五章**：在 `references/casebook.md` 追加 `4` 张重大闭环案例卡，全量 `C01–C28` 纳入 `SKILL.md` 案例索引；在 `docs/WORD_TO_PPTX_PLAYBOOK.md` 新增第五章，并与通用工程底座技能 `academic-ooxml-figure`（含原生组件库与 Word 100% 尺度门禁脚本）协同闭环。
+
+### 变更
+- **重构精简 `SKILL.md` 提升真实出图可执行性**：归档旧版至 `references/SKILL-v0.2.md`，削减过度扮演套话与冗余锚点密度，在文体分流器首列推出 `G4b-2026` 与 `G4c-2026` 实战首选档位，彻底解决旧版参数难直接适配 `14.80 cm` Word 打印版面的问题。
+
 ## [0.2.0] - 2026-12-01
 
 ### 新增
