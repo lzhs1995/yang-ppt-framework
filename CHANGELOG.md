@@ -5,6 +5,13 @@ All notable changes to `yang-ppt-framework` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] v1.1 候选
+
+- 新增学术关系判别、图表分工、按稿次保护作者原意和实证图法参考页。新增独立精简提示供配对。
+- 明确实际版心和裁切策略、三类连接线、可复现统计图和人工自由路径的区别，补充原生编辑与修订态检查。
+- 修正专著案例中总构架和章导言图的分类。台账中的历史正文回指存档，变更日志重新定位。新增校验器和回归测试。
+- 旧版标称高度与时间轴例外按稿次保留。更新的原稿和验收册回读数据见 `references/golden-2026-nsfc-finals.md`。
+
 ## [1.0.0] - 2026-12-11
 
 ### 新增

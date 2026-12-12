@@ -8,11 +8,15 @@
 
 ---
 
-## 零、前置准备与四条全局护栏
+## 零、开始前先确认读图任务
+
+按稿次、图题和用途定位正文与原图，标出作者认可的用词、分组、留白和禁改项。写一句读者看图后应该能回答的问题。逐条列出关系起点、目标、类别、证据、方向和作用范围。详见 `references/empirical-econometric-motifs.md`。
+
+以下命令只针对新文件或另存的工作副本。修订记录、备选页与交付稿分开，保留原件。
 
 ### 1. 工具与格式准备
 
-- **技能与 CLI 依赖**：确保当前 Agent 已挂载 `yang-ppt-framework`（负责构图分流、减法纪律与物理参数折算）与 `officecli`（负责 `.docx` / `.pptx` 原生 OpenXML 读写与结构校验，可通过 `officecli --version` 验证）。
+- `yang-ppt-framework` 判断学术关系和图表分工。需要实际出图时配合 `academic-ooxml-figure`，并按其说明配置验证和渲染依赖。另附 OfficeCLI 样例。
 - **旧版二进制 `.doc` 预处理**：若原始申报书为早期 `.doc` 二进制格式，先在 Microsoft Word 中另存为 `.docx`，或通过命令行无损转换后再交由 `officecli` 解析：
   ```bash
   soffice --headless --convert-to docx proposal.doc
@@ -22,8 +26,8 @@
 ### 2. 四条全局护栏（基于 v0.2 跨项目盲评实证校准）
 
 1. **原文结构忠实度优先于预设模板参数**：框图骨架严格服从申报书正文真实写出的章节层次、核心概念与传导方向；**原文未写的模块（如未提及的研究方法栏、泛化「政府/企业/社会/社区」四主体套话、政策工程口号、双向反馈回路或悬空宏大理论顶帽）一律不加**。
-2. **真原生「一框一线」工程底线**：所有概念节点用单个原生几何形状 `p:sp`（`rect`、`roundRect`、`flowChartTerminator`、`ellipse`）一体成框承载文字，常规交付页保持全页解组（`grpSp=0`）；所有时序/因果传导用原生连接符 `p:cxnSp`（`elbow` 即 `bentConnector3`、`straight` 即 `straightConnector1`、`curve` 即 `curvedConnector3`）双端绑定起止框，**连接符自身带字数恒为 `0`**；无时序分类归拢优先采用 `p:sp` 中的 `leftBrace`、`rightBrace`、`leftBracket`、`bracketPair` 替代多对多交叉箭头。
-3. **终点版心反推字号与包络宽度**：动笔前先读取 Word 版心净宽 $W_{\text{doc}}$，按逆向缩放公式锁定 PPT 内容外接总宽 $W_{\text{union}}$ 与字号 $\text{pt}_{\text{ppt}}$，确保缩印入稿后的等效字号 $\text{pt}_{\text{eff}} \ge 8.5\text{pt}$，单页显式字号控制在 `3` 档以内。
+2. 框间语义线建立起止绑定。调节边检查来源及目标路径，避开无关路径。分隔线、括号和装饰边查遮挡。新绘图优先用可编辑预设形状，登记获准自由路径及统计图片来源。
+3. 先查实际节、分栏、表格内宽、段落缩进和导出范围。验收册宽度要与实际插入处一致。
 4. **洁净交付纪律**：图面词条、构图说明与批处理脚本中禁止输出任何技能库内部溯源编号或未填完的草稿占位符。
 
 ---
@@ -57,10 +61,10 @@ officecli view "$DOCX" text --start 40 --end 160
 
 | 目标档位 | 适用场景判别 | 有字框与总形状预算 | 包络尺寸与配色字号规范 | 方法泳道与结构准则 |
 |---|---|---|---|---|
-| **`G4b` 重大标书整页竖卷路线图** | 80+ 页重大课题投标书的「总体研究思路与技术路线图」或各子课题整页路线图 | 有字框 `67–111`（总 `sp` `99–156`） | 纵向破界竖卷（宽 `38.65–41.87cm` × 高 `44.63–60.48cm`）；纯黑白 `noFill`；主框 `22pt`、中栏分节横幅 `24pt`（`21.05×1.15cm`）、底嵌图题 `18pt` 宋体 | 仅在原文明确交代各阶段方法时，于右侧设等高贯通「研究方法」泳道（宽 `3.70–5.30cm`），逐行对位中栏研究难点 |
+| **G4b 重大标书整页路线图** | 总课题与分课题 | 依据正文分层 | 国社科参考画布 27.00 × 32.40 cm，18.7 / 16.4 pt | 保留简练方法栏，分图与主图呼应 |
 | **`G4a` 5页选题表 / 一般课题单页总图** | 5 页重大选题推荐表、一般/重点课题单页总体框架图、结项总报告总图（另含汇报分章子图） | 单页总图有字框 `66–81`（总 `sp` `90–109`）；分章子图有字框 `20–50`（总 `sp` `21–53`） | 总图近方微竖（宽约 `27.80cm` × 高 `24.41–28.11cm`）；支持汇报功能色（深蓝标题底 `#0070C0`、浅黄列头 `#FAFFDA`、亮蓝虚框 `#00B0F0`、暗红重点 `#9E0848`）或黑白单色；主框 `16pt`、栏头 `20–24pt` 宋体 | 若原文含方法设计，右侧用 `leftBrace` 括接方法列；5 页短表因正文无法展开，允许总图承担较完整的模块与思路交代 |
-| **`G4c` 标书章内局部横图** | 申报书章内「核心概念多维释义图」「认识论递进阶梯图」「子课题咬合闭环图」 | 有字框 `12–22`（总 `sp` `14–26`） | 扁平横版（宽 `24.71–34.73cm`）；纯黑白 `noFill`；显式字号 `16–20pt` 宋体（底嵌 `18pt` 图题） | **不设左右阶段栏与右侧方法泳道**；聚焦单一命题的概念拆解或子课题逻辑关系 |
-| **`G1` 因果机制图与理论综述图** | 期刊论文或申报书理论推演节的「多维因果机制图」「多流派文献映射图」 | 有字框中位 `21`（常见 `14–32`，总 `sp` 定稿常见 `9–61`） | 横向扁宽（常见宽 `21.52–28.10cm`，宽高比约 `1.68`）；默认黑白 `noFill` + `16–22pt` 宋体 | **无右侧方法泳道、无顶栏设问句**；剥离悬挂生硬的宽泛理论背景框，多支汇聚用 `leftBrace` + `dashDot` 虚框降噪 |
+| **G4c 章内横图** | 概念、机制和关系 | 只保留本页主张 | 国社科参考画布 27.00 × 16.20 cm，18.7 / 16.4 pt。密集时间轴另核 16 / 14 pt 例外 | 不擅加方法栏 |
+| **G1 论文图** | 理论、实证设计或样本分流 | 依据问题和版面 | 按论文插入位置重算 | 竞争分支并列，调节指向路径。样本标出求交键、时点、分流和单位 |
 
 #### 1.3 执行「进表 / 进统计图 / 进框图」三向剥离
 
@@ -83,22 +87,22 @@ officecli view "$DOCX" text --start 40 --end 160
 
 #### 2.1 计算 Word 版心净宽 $W_{\text{doc}}$
 
-由 Step 1 `officecli get "$DOCX" /` 读取的页面宽度与左右页边距计算插图可用净宽：
+页面净宽只是上限。还要查分栏、装订线、表格内边距和段落缩进。
 
 $$W_{\text{doc}} = \text{pageWidth} - \text{marginLeft} - \text{marginRight}$$
 
-- 标准中文 A4 竖版单栏（页宽 `21.00cm`，左右页边距 `3.18cm` 或 `3.00cm`）：$W_{\text{doc}} \approx 14.64\text{–}15.00\text{cm}$（窄边距开题或报告页可扩至 `16.29cm`）。
+- 例如国社科参考位置 14.80 cm。若论文实测为 14.50 cm，则按 14.50 cm 单独预测。手动指定与模板冲突时先核差异。缺模板只列假定。
 
-#### 2.2 逆向折算 PPT 字号 $\text{pt}_{\text{ppt}}$ 与包络上限 $W_{\text{union}}$
+#### 2.2 按实际输出区域计算字号与高度
 
-PPT 图稿导出后按版心等比缩印进 Word，读者看到的真实字号为：
+记录画布宽、裁切区域宽、文档有效栏宽和实际插入宽。
 
-$$\text{pt}_{\text{eff}} = \text{pt}_{\text{ppt}} \times \frac{W_{\text{doc}}}{W_{\text{union}}}$$
+`有效字号 = 源字号 × 实际插入宽 / 实际导出区域宽`。整页输出用画布宽，紧裁输出用裁切区域在 PPT 上的等效宽。
 
-**硬性可读底线**：主框文字缩印后 $\text{pt}_{\text{eff}} \ge 8.5\text{pt}$（推荐落在 `8.5–11.5pt` 舒适区），且单页显式字号档位不超过 `3` 档：
-- **章内局部横图 / 论文机制图（`G4c` / `G1`）**：将内容外接总宽 $W_{\text{union}}$ 控在 `21.5–28.0cm`；按 $W_{\text{doc}} = 14.8\text{cm}$ 计，缩放比为 `0.53–0.69`，主框设 **`18pt` 或 `20pt` 宋体**（辅框 `16pt`），缩印后等效 `9.5–12.4pt`。
-- **5 页选题表 / 一般课题总图（`G4a`）**：$W_{\text{union}} \approx 27.8\text{cm}$，缩放比约 `0.53`，主框设 **`16pt` 宋体**、列头 `20pt`、顶标 `24pt`，缩印后主框等效约 `8.5pt`。
-- **重大标书整页竖卷（`G4b`）**：$W_{\text{union}} \approx 38.7\text{–}41.9\text{cm}$，缩放比约 `0.35–0.39`，主框须逆向放大至 **`22pt` 宋体**、中栏分节横幅 **`24pt`**、底嵌图题 `18pt`（若缩入 `16.29cm` 宽版心，`22pt` 等效 `8.56pt`；若缩入 `14.65cm` 常规版心，尽量将包络总宽收紧至 `38.5cm` 以内）。
+字号和占高依据出版要求。先减少重复、利用留白和调整行列，再看实际字形与打印效果。
+- 保留画布比例时，紧裁后的实际插入宽为目标宽度乘以裁切宽占画布宽的比例。窄图建议保留占宽。
+- 明确要求紧裁铺满时，实际插入宽为有效栏宽。检查放大后是否符合版面。
+- 两种策略均按实际插入宽乘以最终图像高宽比估高。保存后读取 `wp:extent`，每厘米 360000 EMU。偏差超过 0.05 cm 时复查，此试验值不能替代目检。
 
 #### 2.3 几何排布预检清单（写入 JSON 蓝图前逐项打钩）
 
@@ -111,17 +115,17 @@ $$\text{pt}_{\text{eff}} = \text{pt}_{\text{ppt}} \times \frac{W_{\text{doc}}}{W
 
 ### Step 3：用 `officecli batch` 构建原生单形状节点与双端连接符并校验
 
-#### 3.1 初始化标准宽屏画布（`33.87 × 19.05 cm`）
+#### 3.1 以国社科章内图为例初始化画布
 
 ```bash
 PPTX="proposal_framework.pptx"
 
 officecli create "$PPTX"
-officecli set "$PPTX" / --prop slideWidth=33.87cm --prop slideHeight=19.05cm
+officecli set "$PPTX" / --prop slideWidth=27cm --prop slideHeight=16.2cm
 officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFFFF
 ```
 
-> **竖卷坐标说明**：绘制 `G4b` 百框竖卷时，`officecli` 支持直接在 `33.87×19.05cm` 标准宽屏上向负坐标或下界延展（如 `y=-18cm` 至 `y=40cm`），也支持用 `slideWidth=42cm --prop slideHeight=60cm` 设为全包络可视画布。
+> 整页路线图把画布高度改为 32.4 cm。所有对象置于实际页面内，禁止越界延展。投影和窄栏另算。
 
 #### 3.2 编写原子批处理脚本 `blueprint.json` 并一键构建
 
@@ -129,7 +133,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
 1. 每个节点显式指定唯一 `name`（如 `st1`、`m_core`、`brace_1`），便于后续连接符绑定与增量修补；
 2. `connector` 的 `from` 与 `to` **必须写完整幻灯片路径**（如 `"/slide[1]/shape[@name=st1]"`），不能简写为裸 `"@name=st1"`。
 
-下面是一份可直接运行的章内研究框架图最小完整 `blueprint.json` 示例（覆盖单形状实线框、`dashDot` 点划虚框容器、`eaVert` 竖排窄框、`rightBrace` 大括号、`#FFFFFF` 白底无框压线签、底嵌 `18pt` 图题及双端挂载 `elbow` / `straight` 连接符）：
+以下 `blueprint.json` 演示命令语法与框间挂载。按目标字体和图题复核，论文图建议将图题移至 Word。
 
 ```json
 [
@@ -151,7 +155,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
       "font": "Times New Roman",
       "font.latin": "Times New Roman",
       "font.ea": "宋体",
-      "size": "18pt",
+      "size": "18.7pt",
       "bold": "true",
       "color": "#000000",
       "align": "center",
@@ -195,7 +199,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
       "font": "Times New Roman",
       "font.latin": "Times New Roman",
       "font.ea": "宋体",
-      "size": "16pt",
+      "size": "16.4pt",
       "bold": "true",
       "color": "#000000",
       "align": "center",
@@ -220,7 +224,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
       "font": "Times New Roman",
       "font.latin": "Times New Roman",
       "font.ea": "宋体",
-      "size": "16pt",
+      "size": "16.4pt",
       "color": "#000000",
       "textDirection": "eaVert",
       "align": "center",
@@ -245,7 +249,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
       "font": "Times New Roman",
       "font.latin": "Times New Roman",
       "font.ea": "宋体",
-      "size": "16pt",
+      "size": "16.4pt",
       "color": "#000000",
       "textDirection": "eaVert",
       "align": "center",
@@ -270,7 +274,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
       "font": "Times New Roman",
       "font.latin": "Times New Roman",
       "font.ea": "宋体",
-      "size": "16pt",
+      "size": "16.4pt",
       "color": "#000000",
       "align": "center",
       "valign": "middle",
@@ -294,7 +298,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
       "font": "Times New Roman",
       "font.latin": "Times New Roman",
       "font.ea": "宋体",
-      "size": "16pt",
+      "size": "16.4pt",
       "color": "#000000",
       "align": "center",
       "valign": "middle",
@@ -335,7 +339,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
       "font": "Times New Roman",
       "font.latin": "Times New Roman",
       "font.ea": "宋体",
-      "size": "18pt",
+      "size": "18.7pt",
       "bold": "true",
       "color": "#000000",
       "align": "center",
@@ -410,7 +414,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
       "font": "Times New Roman",
       "font.latin": "Times New Roman",
       "font.ea": "宋体",
-      "size": "14pt",
+      "size": "16.4pt",
       "color": "#000000",
       "align": "center",
       "valign": "middle",
@@ -433,7 +437,7 @@ officecli add "$PPTX" / --type slide --prop layout=Blank --prop background=#FFFF
       "font": "Times New Roman",
       "font.latin": "Times New Roman",
       "font.ea": "宋体",
-      "size": "18pt",
+      "size": "18.7pt",
       "bold": "true",
       "color": "#000000",
       "align": "center",
@@ -460,7 +464,7 @@ officecli view "$PPTX" html -o preview.html
 officecli view "$PPTX" screenshot --page 1 -o preview_s1.png
 officecli view "$PPTX" svg --page 1 > preview_s1.svg
 
-# 4. 核查全部连接符均已双端挂载（均带 startShape 与 endShape）并落盘释放驻留
+# 4. 框间语义线核查 startShape 与 endShape。其他连接按角色另核。
 officecli get "$PPTX" '/slide[1]' --depth 1
 officecli close "$PPTX"
 ```
@@ -491,7 +495,7 @@ DOCX="proposal.docx"
 officecli add "$DOCX" /body --type paragraph --after '/body/p[42]' \
   --prop align=center --prop keepNext=true --prop spaceBefore=6pt --prop spaceAfter=2pt
 
-# 2. 嵌入矢量 .emf（宽度严格对齐 Step 2 测算的版心净宽 W_doc，如 14.8cm）
+# 2. 以下针对已确认要在 14.8 cm 栏位铺满的图，窄图按 Step 2 另算。
 officecli add "$DOCX" '/body/p[43]' --type image \
   --prop src=fig1_framework.emf --prop width=14.8cm --prop alt="图1 总体研究框架图"
 
@@ -507,11 +511,13 @@ officecli view "$DOCX" issues
 officecli close "$DOCX"
 ```
 
+保存重开 Word 工作副本。核对图片稿次、图题、表题和邻接正文，在修订显示与另存后接受修订两种状态分别查看。含 `w:pPr/w:rPr/w:del` 的段末若跨样式合并，检查合并链。保留同样式正常修订。
+
 ---
 
 ## 二、新建课题申报书直出 `.pptx` 即拷即用提示词模板（3 套）
 
-> **v0.2 盲评实证提示**：在跨项目双模型盲评中发现，若提示词未显式声明「原文优先于模板参数」，高推理模型或长上下文会话容易受重大标书重型样例牵引，给短小章节强加研究方法泳道或工程口号，或将技能内部编号带入输出。以下三套模板均已内置经实证校准的反过度建造护栏，复制后仅需替换花括号 `{...}` 中的文件路径与目标章节即可直接运行。
+> 模板以原文为准，参数按实际目标核对。所有模板还需通过第五节的交付核验。
 
 ### 模板 ①：80+ 页重大课题投标书 · 整页竖卷总体/子课题技术路线图（`G4b`）
 
@@ -523,8 +529,8 @@ officecli close "$DOCX"
 
 请严格按以下四步执行并交付：
 1. 精读与剥离：用 `officecli view` 和 `officecli get` 读取《{proposal.docx}》大纲、版心净宽 W_doc 与目标章节全文。先把数据库清单、具体变量指标、访谈提纲与成员分工剥离为表格建议，只将核心研究阶段、概念维度、因果剥离机制与正文明确写到的研究方法纳入路线图；执行四级抽词压缩（中文框词长聚焦 4–6 字，常规方法去掉冗余“法”字，词条与正文小标题逐字一致）。
-2. 锁定 G4b 蓝图与逆向字号：按 G4b 重大标书竖卷规制控制规模（有字框约 67–111 个，总形状 99–156 个，严禁突破 160 框上限）；包络宽控在 38.65–41.87cm、高 44.63–60.48cm；纯黑白无彩填（`fill=none`）；主框 22pt、中栏分节横幅 24pt（21.05×1.15cm）、底嵌图题 18pt（宋体 + Times New Roman），并按 `pt_eff = pt_ppt * (W_doc / W_union)` 验算缩印等效字号。仅当原文明确写出各阶段方法时，在右侧设等高贯通「研究方法」泳道（宽 3.70–5.30cm）并与中栏难点逐行同高对位；同层并列达 5 项以上处改用 1.0–1.45cm 宽 `textDirection=eaVert` 竖排窄框。
-3. 原子构建原生一框一线：通过 `officecli batch` 生成全部单形状 `p:sp` 节点与双端挂载（`from`/`to` 指向明确 `@name=`）的 `elbow`/`straight` 原生连接符 `p:cxnSp`（连接符自身零文字；双向互动注记用 `fill=#FFFFFF, line=none` 白底遮罩框压线；无时序归拢用 `leftBrace`/`rightBrace` 或 `dashDot` 虚框容器）；全程零位图、零 SmartArt。
+2. 国社科版式参考为 27.00 × 32.40 cm，主次字号 18.7 / 16.4 pt。按实际栏位核算图题与总高度。简练的方法栏保留。框数由正文决定。
+3. 以原生节点和框间双端绑定线构建，检查作用域、调节落点和装饰遮挡。
 4. 双重校验交付：依次运行 `officecli validate "{roadmap_g4b.pptx}"`、`officecli view "{roadmap_g4b.pptx}" issues`、`officecli view "{roadmap_g4b.pptx}" stats` 与 `officecli view "{roadmap_g4b.pptx}" html -o preview_g4b.html` 自检，确认零报错、零画布外残留废框后执行 `officecli close "{roadmap_g4b.pptx}"`，输出生成文件的路径、W_doc 缩放核算表与图文剥离说明。
 ```
 
@@ -537,9 +543,9 @@ officecli close "$DOCX"
 原文结构忠实度优先于预设模板参数，原文未写的模块（如未提及的研究方法栏、四主体套话、政策口号）一律不加，禁止输出内部溯源编号。
 
 请严格按以下规程执行并交付：
-1. 档位锁定与减法筛查：用 `officecli` 读取《{proposal.docx}》版心净宽 W_doc 与目标小节原文。按章内局部横图 `G4c`（有字框 12–22 个，总形状 14–26 个）或单节因果机制图 `G1`（有字框常见 14–32 个）严控体量，切忌套用百框竖版三泳道模板——不设左右阶段栏与右侧方法泳道，不强加顶栏设问句，剔除正文中具体百分比数字；若顶层宽泛背景理论在具体机制中悬挂生硬，在第 1 页输出剥离悬空理论框的纯净版，按需在第 2 页附带含理论框备选版。
-2. 版心折算与拓扑降噪：画布采用 33.87×19.05cm 宽屏，内容包络总宽 W_union 控在 21.5–30.0cm 内，主框设 18–20pt（辅框 16pt）宋体 + Times New Roman，确保缩入 Word 单栏版心后 `pt_eff >= 9.0pt` 且全页显式字号不超过 3 档。每个节点单形状一体成框、全页解组（`grpSp=0`，黑白 `fill=none` + `1pt` 实线）；遇到 3 支以上并列子维度汇向下游或纯概念拆解时，用 `leftBrace`/`rightBrace`/`bracketPair` 或 `dashDot` 点划线虚框替代多对多交叉箭头。
-3. 原子构建与校验：用 `officecli batch` 一次性写入节点与双端绑定的 `elbow`/`straight` 连接符（连接符零文字），运行 `officecli validate "{mechanism_g4c.pptx}"`、`officecli view "{mechanism_g4c.pptx}" issues` 与 `officecli view "{mechanism_g4c.pptx}" screenshot --page 1 -o preview_mech.png` 核验无重叠、无断线、零位图后执行 `officecli close "{mechanism_g4c.pptx}"` 交付。
+1. 先定位原文和目标 Word 栏宽，逐条核对关系、证据与适用章节。不添加悬空理论框或无依据的方法栏。
+2. 国社科章内图参考画布 27.00 × 16.20 cm，字号 18.7 / 16.4 pt。论文按实际栏宽另算。并列项和竞争假设用对等分支。调节箭头指向指定路径。交互项才用乘号。
+3. 构建可编辑对象，按角色检查连接线，复核几何、术语与题注，核验 PowerPoint 拖动及 Word 实插。
 ```
 
 ### 模板 ③：5 页选题推荐表 / 一般课题与结项报告单页总框架图（`G4a`）
@@ -560,7 +566,7 @@ officecli close "$DOCX"
 
 ## 三、人机协同迭代修改 `.pptx` 实战指南（三大高频返修场景）
 
-初版 `.pptx` 交付审阅后，人类审图意见通常从**幻灯片画布批注**、**Word 批注/修订留痕**或**口头/微信指令**三条渠道返回。严禁每次返修推倒重画或拆出孤立临时文件，统一在**单一主干 `.pptx`** 内按下列规程无损演进。
+先在有版本号的工作副本改稿。核对旧页和修订页差异，再导出仅含拟交付页的版本。
 
 ### 场景 1：审图人在 PPTX 画布直接添加红字 / 文本框批注
 
@@ -599,7 +605,7 @@ officecli close "$DOCX"
      officecli set "$PPTX" '/slide[2]/shape[@id=100012]' \
        --prop geometry=roundRect --prop fill=none --prop line=#000000 --prop lineWidth=1pt
      ```
-   - **翻转因果流向并重绑双端连接符**：平移目标框横坐标后，直接修改连接符 `from` 与 `to`（或删掉碎折线改补 `leftBrace` + 单箭头）：
+   - **确认方向并重绑框间连接线**。只有原文或作者修订明确要求时才反转方向。
      ```bash
      officecli set "$PPTX" '/slide[2]/connector[@id=100028]' \
        --prop from='/slide[2]/shape[@id=100014]' --prop to='/slide[2]/shape[@id=100011]' \
@@ -637,8 +643,8 @@ officecli close "$DOCX"
    officecli get "$DOCX" '/body/p[@paraId=1A2B3C4D]' --depth 2
    officecli view "$DOCX" outline
    ```
-3. **在主干 `.pptx` 原位插页同步词条与拓扑（禁拆临时小补丁包）**：
-   不要把单页拆出去另建临时补丁 `.pptx`（极易在截稿合并时漏合修改）！直接在主干 `.pptx` 克隆新页并执行精确词条替换或分支增删：
+3. **在工作副本中同步词条与结构**
+   原页保留作对照，修改克隆页并核验每个词条和箭头。
    ```bash
    officecli add "$PPTX" / --from '/slide[1]'
    officecli set "$PPTX" '/slide[2]' --find "文化交融" --replace "文化交际"
@@ -652,14 +658,14 @@ officecli close "$DOCX"
 
 面对口头或微信发来的简短直觉反馈，按下列**几何诊断动作 + 删改收口四联检**精准落地：
 
-#### 1. 「框图中间太挤 / 复制进 Word 里字太小」——先缩连接符压 $W_{\text{union}}$，再核 $\text{pt}_{\text{eff}} \ge 8.5\text{pt}$
+#### 1. 中间拥挤或插入后字太小
 
-- **第一步查真因**：运行 `officecli get "$PPTX" '/slide[2]' --depth 1 --json`，计算所有元素的外接总宽 $W_{\text{union}} = \max(x + \text{width}) - \min(x)$。缩进 Word 字小的头号元凶往往不是 PPT 字号小，而是**水平连接符拉得过长**（或画布外遗留停靠框把 $W_{\text{union}}$ 撑大到了 `32cm+` 乃至 `80cm+`），导致缩放比 $W_{\text{doc}} / W_{\text{union}}$ 暴跌。
+- 核查实际插入宽度、紧裁策略、过长文本与非必要列，先找出引入问题的步骤。
 - **第二步四招腾空间**：
-  1. **优先缩短全部水平连接符与列间距**：将右侧各列整体左移，把 $W_{\text{union}}$ 压缩 `20%–30%`（例如从 `30.2cm` 压至 `23.5cm`，入 `15.0cm` Word 版心的缩放比即从 `0.497` 跃升至 `0.638`，`18pt` 文字等效字号直接从 `8.9pt` 升至 `11.5pt`）；
+  1. 重复信息移表。减少宽度浪费，调整空白，避免调节线穿越其他路径。
   2. **过宽单列改双行折行**：把占宽过大的次要列（如单行 8 字横框）改为两行窄框，把省出的横向与纵向余量让给拥挤的核心中列；
   3. **局部双列子网格**：当某一母类分支单独膨胀到 `8–9` 个并列框（其余分支仅 `2–3` 框）时，将该分支排成紧凑局部双列子网格防纵向冲出画布底边；若后续奉命把该分支拆成独立专题图，纵向空间充裕后立即恢复标准等宽单列；
-  4. **复算底线**：修改后再次核算 $\text{pt}_{\text{eff}} = \text{pt}_{\text{ppt}} \times (W_{\text{doc}} / W_{\text{union}}) \ge 8.5\text{pt}$。
+  4. 核对导出后的有效字号、实际插入尺寸及各项关系范围。
 
 #### 2. 「砍掉某模块 / 删掉某国案例 / 精简某分支」——必过「删改收口四联检」
 
@@ -670,7 +676,7 @@ officecli close "$DOCX"
 | **① 父框统称数字联动** | 子分支删去 1 个国家或 1 个维度后，上游总括框仍写着「共选取9个国家」「四大机制」，出现「写九列八」数字失配 | 运行 `officecli query "$PPTX" 'shape:contains("个")'` 及检索「两/三/四/五/六/七/八/九」，将父框统称数字与现存子节点数严格对齐 |
 | **② 失偶对偶词清理** | 按意见整组砍掉「支持主体（政府/企业/社会/社区）」后，原配对端仍残留孤立的「支持客体」标签，语义悬空 | 检查被删概念是否存在「主体/客体」「供给/需求」「内生/外生」配对签，对失偶标签执行 `officecli remove` 或改写为自足名词 |
 | **③ 孤立标点与半成品占位符清零** | 修改带引号的模块名后，画布上遗留两个独立的左右引号小框（`“` / `”`），或角落残留草稿期未填完的 `功能（……）` | 运行 `officecli get "$PPTX" '/slide[2]' --depth 1` 逐行扫视短文本形状与 `officecli query "$PPTX" 'shape:contains("……")'`，删净孤立标点框与残余省略号 |
-| **④ 画布外停靠区与误粘位图清场** | 改图时把旧模块拖到画布外 `x < 0cm` 或 `x > 33.87cm` 暂存忘删，或误粘极小杂点位图，导出 `.emf` 时外接宽被撑至百厘米级，Word 内字缩成 `2pt` 灰点 | 核查所有形状坐标均在目标包络内，移除全部画布外备份框；运行 `officecli view "$PPTX" stats` 确认 **`Pictures: 0`** |
+| **④ 画布外残留和图片** | 备份框或意外图片会改变裁切尺寸 | 按该页真实宽高检查边界，保留获准统计图，移除无关停靠框 |
 
 收口校验命令：
 
@@ -697,8 +703,8 @@ officecli close "$PPTX"
 请严格按以下步骤执行：
 1. 用 `officecli get "{framework.pptx}" '/slide[1]' --depth 1` 与 `officecli query "{framework.pptx}" 'shape[color=#FF0000]'` 完整提取第 1 页所有批注内容及其指向的节点/连接符，先列出逐条修改清单。
 2. 保持 `/slide[1]` 原批注页一字不动作为基准留档！用 `officecli add "{framework.pptx}" / --from '/slide[1]'` 克隆出 `/slide[2]`（若批注涉及“另做一个简版/去理论框版”或“折线 vs 大括号对比”，再克隆 `/slide[3]` 做梯度方案）。
-3. 在 `/slide[2]`（及 `/slide[3]`）上将旧组合执行 `ungroup=true`（确保 `grpSp=0`），删除克隆过来的红字批注框，按稳定 `@id=` 精准调整形状框线、因果箭头流向与上下层横坐标对位，保持全部连接符双端真挂载且零文字。
-4. 执行「删改收口四联检」（核查父框统称数字、失偶对偶词、孤立标点/占位符、画布外停靠框与 `Pictures: 0`），重算 Word 版心（按 `{14.8cm}` 计）缩印等效字号 `pt_eff >= 8.5pt`，通过 `officecli validate "{framework.pptx}"` 与 `officecli view "{framework.pptx}" screenshot --page 1-2 --grid 2 -o diff_check.png` 视觉自检后执行 `officecli close "{framework.pptx}"` 交付。
+3. 在修订页移除已处理的批注，未决意见另记录。按角色检查连接。
+4. 清扫交付副本，检查源稿与目标 Word 版面，再验证实际拖动、重开和题注。
 ```
 
 ### 修订模板 B：响应 Word `.docx` 批注与 `<w:ins>` / `<w:del>` 修订同步改图
@@ -711,7 +717,7 @@ officecli close "$PPTX"
 
 请严格按以下步骤执行：
 1. 对《{proposal_revised.docx}》运行 `officecli query "{proposal_revised.docx}" 'comment[done=false]'`、`officecli query "{proposal_revised.docx}" 'revision[revision.type=ins]'`、`officecli query "{proposal_revised.docx}" 'revision[revision.type=del]'` 及 `officecli view "{proposal_revised.docx}" outline`，定位所有涉及章节标题改名、核心术语统一、方法删减或配图增删的修订点。
-2. 严禁新建孤立临时补丁 PPTX！直接在主干 `{framework.pptx}` 中克隆对应原图页生成新修订页，将图内各级维度词、机制词与图题编号同修订后的 Word 正文逐字对齐。
+2. 按稿次配对，在工作副本克隆对应图页，按已确认修订更新图中术语与章际关系。
 3. 执行「删改收口四联检」，运行 `officecli validate "{framework.pptx}"` 与 `officecli view "{framework.pptx}" issues` 确认零错误后刷盘 `officecli close "{framework.pptx}"`，并给出需同步替换回《{proposal_revised.docx}》的图片清单、防图题跨页（`keepNext=true`）设置建议及正文引图编号核对表。
 ```
 
@@ -726,22 +732,22 @@ officecli close "$PPTX"
 
 请严格按以下步骤执行：
 1. 保留原第 `{N}` 页不动，用 `officecli add "{framework.pptx}" / --from '/slide[{N}]'` 克隆新页实施修改。
-2. 优先缩短列间水平连接符并收窄内容外接总宽 `W_union`，将过宽次要列改为双行折行或 `1.0–1.45cm` 宽 `eaVert` 竖排窄框，用 `leftBrace` 大括号或 `dashDot` 点划虚框替代 3 支以上交叉连接符；按目标 Word 版心净宽 `{14.8cm}` 核算并确保修改后主框 `pt_eff = pt_ppt * (W_doc / W_union) >= 8.5pt`。
-3. 针对被砍除或合并的模块，逐项执行「删改收口四联检」：① 联动修正上游父框统称数字；② 清理失去配对的失偶词；③ 清空残留孤立引号框与未填完省略号；④ 清空画布外侧全部停靠旧框并确认 `Pictures: 0`。
+2. 重复明细移表。保留限定词、分组与单位。检查框间语义线、调节线和分隔线，按实际导出策略核算有效字号。
+3. 复核总数、配对术语、遗留标点、越界对象以及所有获准图片的用途与重建来源。
 4. 运行 `officecli validate "{framework.pptx}"`、`officecli view "{framework.pptx}" issues` 与 `officecli view "{framework.pptx}" html -o revised_preview.html` 核验通过后执行 `officecli close "{framework.pptx}"`，汇报前后外接尺寸 `W_union`、连接符数量变化与等效字号提升结果。
 ```
 
 ---
 
-## 五、2026 重大标书实战升级：`27.0cm` 双档字号、不缩字号压扁与 `12-05` 终稿门禁
+## 五、交付前按真实稿件验收
 
-> 基于 `2026-12` 重大申报书全流程实战与杨老师口头审定终稿沉淀，**正式取代旧版 `41.87×60.48cm` 超宽画布起草做法**，并全面配合工程同伴技能 `academic-ooxml-figure` 执行标准化交付。
+> 结构验证、生成验收册、实际入稿和人工复述分别记录。列出未核验项。
 
-### 1. 画布锁定 `27.00 cm` 与严守两级字号（告别缩放字盲）
+### 1. 核对画布、目标宽度和字号
 
-在常见中文 A4 申报书表格（净宽 **`14.80 cm`**）中，直接锁定 PPT 画布宽 **`27.00 cm`**（固定缩放比 `0.5481`）：
-- **整页路线图**：画布 **`27.00 × 32.40 cm`**，入表高 `17.26–17.48 cm`，加图题恰好独占 `1` 页 A4；
-- **章内横图**：画布 **`27.00 × 16.20 cm`**，内容包络高控在 `7.1–12.6 cm`，入表高 **`3.9–6.9 cm`**（严守不超半页纸红线）；
+以下为国社科参考起点。紧裁和实际占宽影响字号，按第二步复算。
+- 整页图约 27.00 × 32.40 cm，另为图题预留空间。
+- 章内图约 27.00 × 16.20 cm。检查是否挤压正文，窄统计图保留占宽。
 - **字号与纯黑规制**：仅保留 **`18.7 pt`**（锚点/主标题，入 Word 等效 `10.25 pt`）和 **`16.4 pt`**（正文与节点，等效 `8.99 pt`）两档；高密时间轴特例允许 `16.0 / 14.0 pt + spc=-150`；全页锁定 `宋体 + Times New Roman`、纯黑 `#000000`、`noFill`（仅压线签填 `#FFFFFF`）；密排子容器标题可从 `18.7pt` 粗体降为 **`16.4pt` 粗体**防抢主重。
 
 ### 2. 「不缩字号、以宽换高」纵向压扁三步法
@@ -752,13 +758,13 @@ officecli close "$PPTX"
 
 ### 3. `12-05` 终稿微雕与自动化 Word 门禁
 
-交稿前须全部核对四项细则，再运行 `academic-ooxml-figure` 的门禁脚本生成真实 `14.80 cm` Word 验收册：
+以下国社科专名和符号仅适用于该项目。
 - **隔字符**：并列短语紧贴 `·` 分隔（超宽通栏横幅除外）、`｜` 表定位、`×` 表耦合、`→` 表微传导；**同一框内并列词折行时，上一行尾必挂 `·`**；生命历程起止加 `- … +`；
 - **专名与符号**：所有 `十五五` 必加中文双引号 **`“十五五”`** 并微加宽文本框 `0.45 cm`；复杂符号 `⇄` 拆成独立小框免撑乱宋体行距；删去多余短分隔线；
-- **一键门禁校验**：
+- 下例中 `FIGURE_SKILL` 为配套工程目录，14.80 只适用于已核目标宽度。需要时按工程版说明使用 `--from-docx` 或附加 `--policy`。
 
 ```bash
-python3 scripts/pptx_word_gate.py deliverable.pptx --out-dir ./gate_out --render-word-proof
+python3 "$FIGURE_SKILL/scripts/pptx_word_gate.py" deliverable.pptx --word-width-cm 14.80 --out-dir ./gate_out --render-word-proof
 ```
 
-确认输出 `officecli validate` 零报错、`Pictures=0`、`custGeom=0`、无残留 `#FF0000` 批注框且 Word `@14.80 cm` 验收册版面清爽后，方可视为可交导师/排版定稿。
+验证缺失时列为未核验。阅读报告中的错误、提示与例外。用 PowerPoint 副本改字、拖动、保存重开并查连接跟随。用 Word 副本核对实插、图题分页、相邻表格和修订显示。遮住图题让读者复述开头的问题，记录未决歧义。

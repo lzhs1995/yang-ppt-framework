@@ -1,13 +1,13 @@
 # yang-ppt-framework · 我给杨老师画图的方法（多文体学术框架构图与 PPT「一框一线」Agent Skill）
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
-[![Status: v0.2 multi-genre (25 projects)](https://img.shields.io/badge/Status-v0.2_multi--genre_(25_projects)-2ea44f)](#保真度盲评与跨项目演进--fidelity-benchmark)
-[![Quality Check: 15/15 Passed](https://img.shields.io/badge/Quality_Check-15%2F15_Passed-blue)](SKILL.md)
+**v1.1 候选**　｜　方法层与 `academic-ooxml-figure` 工程层配合。尚待独立未见图稿和目标软件验证。
+
 [![Agents: Claude Code | Codex | Gemini CLI](https://img.shields.io/badge/Agents-Claude_Code_%7C_Codex_%7C_Gemini_CLI-6f42c1)](#快速安装--quick-install)
 
-> **How I (Ruipeng Lu) draw research framework diagrams for Prof. Yang Juhua across journal articles, monographs, major grants, and special sociological topologies: genre-aware diagramming thinking, anti-overbuilding discipline & native PowerPoint box-and-line (`一框一线`) craft.**
+> A reader-first method for editable research figures. Identify the research claims and their scope, then test the diagram in the target document.
 >
-> 这是我（卢瑞鹏）给杨菊华教授绘制论文、课题申报书与学术专著思路框架图时形成的方法：**先按文体分流定框数预算与骨架、严守反过度建造纪律做减法，再用 PowerPoint 原生「一框一线」矢量工程落地**。杨老师负责研究立意、审图与定稿，这里记录的是执笔人的画法与审改响应规律，不代表杨老师本人的观点。按女娲（`nuwa-skill`）「更新与升级」流程蒸馏为跨端开源 Agent Skill。
+> 从给杨老师绘图的实践中归纳。先确定读者能否辨认关系、范围与观测单位，再按文体规划可编辑结构。这里记录绘图者的经验，不能代表审图人发言。
 >
 > **v0.2 语料覆盖 `25` 个非封存项目**（`[P01]`–`[P07]`、`[P09]`–`[P18]`、`[P20]`–`[P21]`、`[P24]`–`[P28]`、`[P30]`，共 `53` 份 `.pptx`、`783` 页幻灯片、`29,992` 个原生形状 `p:sp` 与 `8,287` 条原生连接符 `p:cxnSp` `[P01/F02/S1]`、`[P18/F04/S17]`；按 `6` 大上位类别 `G1`–`G6`、含 `9` 个互斥子类做跨文件同源去重后为 **`82` 条独立框图演化链**，名册见 `references/sources/corpus-index.md` 第三节），针对性校准了 `v0.1` 单一重大投标书规则跨文体过拟合的局限（归纳）。
 
@@ -17,7 +17,15 @@
 
 [Compare the two versions of case C02](https://www.youtube.com/watch?v=Vth0ChlOHFw) to see why “empirical analysis” became “empirical argument” in the project diagram Ruipeng Lu drew, then inspect a connector in a separate PowerPoint example made with officecli.
 
-## 项目定位与 v0.2 核心升级 | Overview & Key Upgrades
+## 先完成一次审图
+
+1. 准备正文、作者认可的旧图和目标 Word 栏宽。试用“用一框一线画出下文相互竞争的两种解释，注明哪些章节检验中介，并列出移至表格的明细”。
+2. 在 [SKILL.md](SKILL.md) 先核对读者问题，再按 [实证图法页](references/empirical-econometric-motifs.md) 对照关系、方向、证据和作用范围。预期看到竞争分支并列，调节线指向具体路径。
+3. 对照 [操作手册](docs/WORD_TO_PPTX_PLAYBOOK.md) 和工程层生成原生 PPT。保存重开，拖动关键节点，再到目标 Word 的插图位置复核实际尺寸、题注与修订显示。以文档实物和核验记录为准。
+
+[精简提示](references/lean.md) 可单独用于同模型配对。与完整提示组使用相同原文、工具和预算，分开上下文，按模型记录关键错误、首稿可用性和返工时间。以往文本评估不验证候选版出图质量。
+
+## 文体分类的历史样本（v0.2）
 
 在社会科学论文、专著与课题写作中，AI 辅助画图常犯两类极端错误：要么落入「彩色渐变圆角框 + 微软雅黑小字 + 底部万金油方法条 + 模糊位图截图」的通用美工腔；要么把重大课题投标书的「百框三纵栏竖卷」机械搬进单篇期刊论文或专著小图，造成严重过度建造。
 
@@ -31,9 +39,9 @@
 | **`G2` 英文跨层、`G5` 多元特殊拓扑与 `G6` 汇报生计框图**（`G2=1` + `G5=7` + `G6=6`，与上三行互斥合计 `82` 链） | `[P13/F03/S1]`、`[P01/F02/S1]`、`[P03/F03/S1]`、`[P15/F02/S1]`、`[P26/F02/S3]`、`[P28/F03/S2]` | `6–53 sp` | （归纳）`G2` 英文科尔曼之船无框斜线（`n=1`，样本少）；`G5` 三代阶梯轴与跨期弧极性图（`n=2`，样本少）、圆环径向/扇区生命周期（`n=1`，样本少）、五代亲属网格（`n=1`，样本少）、经典著述合叶/叠括号分类树（`n=3`）；`G6` 生计五边形与汇报总分框图（`n=6`） |
 
 ### 核心组件一览
-- **双层解耦 + 文体分流器 + 物理落地规制（`SKILL.md`，`29,879 B` 精简主干版）**：第①层归纳文体判别、图文表分流、反过度建造与四级短词压缩（跨 Mermaid / SVG / Draw.io / 同行审图通用）；第②层基于 `783` 页幻灯片与 `212` 项文稿媒体（`205` 条过滤比对记录）提炼 `33.87×19.05cm` 宽屏画布、版心缩放字号反推公式、宋体 + Times New Roman、`p:cxnSp` 真拓扑绑定与 `p:sp` 括号分工，以及 `.emf` / `.png` 入稿规制（归纳）。
-- **5 个核心跨文体招式、3 个跨项目验证心智模型、2 条独立几何启发式、2 条常见误读、2 处内在张力**（未删减全量稿存档于 `v0.2-draft` 分支）。
-- **24 张实证案例卡（`references/casebook.md`，`C01`–`C24`）**：覆盖重大投标书、期刊论文批注（推定）返修、托育专著跨三年三期演进与清样删图、`5` 页重大选题表减法、英文跨层图、SmartArt 解组反例与五代亲属谱系精修。
+- 核心技能按读者任务、文体和实际载体依次分流。历史画布尺寸仅为对应项目的案例。
+- 国社科参考文档见 `references/golden-2026-nsfc-finals.md`，明确区分预测、验收册实插与最终 Word 入稿。
+- `references/casebook.md` 包含 C01–C28。后四项属于同一项目的后续经验。
 - **7 类场景 18 组原话与审改记录样本（`references/voice.md`，`V01`–`V18`）**：按 `references/voice.md` 结构收录图面四字格词组、幻灯片原页批注（推定）、Word 审稿批注与修订手迹及统稿交接记录。
 - **全量事实溯源底座（`references/sources/corpus-index.md` & `references/fact_claims.jsonl`）**：索引全部 `25` 个非封存项目的 `107` 个文件与 `82` 条去重演化链名册，并将技能陈述逐条映射至事实库主键。
 - **可编辑示例（`examples/demo_yang_framework.pptx`）**：用 `officecli` 生成的零位图原生形状与连接符示例。
@@ -42,7 +50,7 @@
 
 ## 快速安装 | Quick Install
 
-支持 **Claude Code**、**Codex CLI**、**Gemini CLI / Antigravity** 以及多端共享的 `~/.agents/skills/` 目录：
+在隔离工作区试用候选版时，显式加载当前目录的 `SKILL.md` 与配套工程版，并核对所读路径与摘要。下列是新环境安装公开仓库的历史方式，远端版本可能不同。已有入口先核对来源，避免覆盖。
 
 ```bash
 # 1. 克隆仓库到共享 skills 目录
@@ -51,12 +59,12 @@ git clone https://github.com/lzhs1995/yang-ppt-framework.git ~/.agents/skills/ya
 
 # 2. 按需软链接挂载到 Claude Code / Codex / Gemini CLI
 mkdir -p ~/.claude/skills ~/.codex/skills ~/.gemini/skills
-ln -sfn ~/.agents/skills/yang-ppt-framework ~/.claude/skills/yang-ppt-framework
-ln -sfn ~/.agents/skills/yang-ppt-framework ~/.codex/skills/yang-ppt-framework
-ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
+ln -s ~/.agents/skills/yang-ppt-framework ~/.claude/skills/yang-ppt-framework
+ln -s ~/.agents/skills/yang-ppt-framework ~/.codex/skills/yang-ppt-framework
+ln -s ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 ```
 
-> 若需启用第②层直出原生可编辑 `.pptx` 的能力，请确保本机已安装 [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)（仅使用第①层构图、审图或输出 Mermaid/SVG 时无需安装）。
+> 仅做结构与审图时可独立使用方法层。工程校验与 Word 验收册还需安装工程技能及其声明的依赖，包括 [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)。
 
 ---
 
@@ -89,7 +97,7 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 ```text
 调用 yang-ppt-framework 双层规程配合 officecli，为论文《双职工家庭育儿时间配置与支持机制研究》
 生成一份原生可编辑的白底黑线宋体「一框一线」机制图 mechanism.pptx：单形状一体成框、全页解组、
-多分支用 leftBrace 归拢、连接符双端绑定且零内嵌文字，生成后运行 officecli validate 校验。
+框间连接符双端绑定，调节线明确目标路径，装饰线另列。运行结构验证并核验实际编辑与入稿。
 ```
 
 ---
@@ -98,24 +106,37 @@ ln -sfn ~/.agents/skills/yang-ppt-framework ~/.gemini/skills/yang-ppt-framework
 
 ```text
 yang-ppt-framework/
-├── SKILL.md                           # 核心技能文件（29.9KB 精简版：文体分流器、反过度建造、双层架构、5招式、3心智模型）
+├── SKILL.md                           # 主入口，研究关系、图表分工及真实交付
 ├── FIDELITY.md                        # 双臂盲评与溯源复核历史档案（v0.1.0 自评、v0.1.1 复评与 v0.2 跨项目双模型盲评）
-├── README.md                          # 开源项目说明文档（v0.2 多项目多文体版）
+├── README.md                          # 工作树说明及试用入口
 ├── CHANGELOG.md                       # 版本演进日志
 ├── LICENSE                            # MIT 开源许可证
-├── .gitignore                         # Git 忽略规则
+├── scripts/check_claims.py            # 定位、漏登和事实编号核查
+├── tests/test_claims.py               # 空白处理、错位、误改与漏登回归
 ├── examples/
 │   └── demo_yang_framework.pptx       # 用 officecli 生成的原生「一框一线」可编辑示例 PPTX
 └── references/
-    ├── casebook.md                    # 24 张跨文体构图/减法/统稿/特殊拓扑实证案例卡（C01–C24）
+    ├── casebook.md                    # C01–C28
+    ├── empirical-econometric-motifs.md # 实证图法与工程交接示例
+    ├── lean.md                        # 单独加载的精简组
+    ├── golden-2026-nsfc-finals.md       # 国社科两套原稿与验收册尺寸
+    ├── SKILL-v0.2.md                   # 冻结的历史正文
     ├── voice.md                       # 7 类场景 18 段图面词组、批注（推定）与修订手迹样本（V01–V18）
     ├── fact_claims.jsonl              # 技能文件事实陈述与事实库 ID 逐条映射清单
     ├── sources/
     │   └── corpus-index.md            # v0.2 实际使用的 25 个非封存项目与 82 条去重演化链索引
-    └── research/                      # v0.1 阶段单项目调研底稿与历史封存考题存档
+    └── research/                      # 内部历史档案，不随运行包分发
 ```
 
----
+## 仓库核验
+
+```bash
+python3 -B scripts/check_claims.py
+python3 -B -m unittest discover -s tests -v
+```
+
+常规检查逐条比对相对路径、行号、去首尾空白原句和引用格式。历史正文指向 `references/SKILL-v0.2.md`。维护者可另传 `--facts <distill_filtered目录>` 核对历史对象编号，传 `--finals <经授权的国社科原件目录>` 回读两套原稿及既有验收册。未提供原料的检查明确列出未运行环节。句义与证据是否吻合仍需审读。只读运行包无需包含台账、原件与测试。
+
 
 ## 保真度盲评与跨项目演进 | Fidelity Benchmark
 
@@ -123,7 +144,7 @@ yang-ppt-framework/
 - **`v0.2` 的校准路径（归纳）**：基于 `25` 个非封存项目（按 `6` 大上位类别 `G1`–`G6`、含 `9` 个互斥子类归并共 `82` 条去重演化链，见 `references/sources/corpus-index.md` 第三节）的实测事实库，将百框竖卷与右侧方法泳道收窄回 `G4b` 重大标书路线图档位（`n=6` `[P18/F04]`，样本少），新增文体分流器、反过度建造纪律、专著四级体量与清样删图（`n=1` `[P30/F03]`，样本少）、短表功能色及多元特殊拓扑规制，并对定量陈述建立事实编号映射。
 - **`v0.2.0` 跨项目双模型盲评与精简定版**：在 5 个整项目封存题上，全仓带事实编号陈述经门审核对**判错 `0`、泄题命中 `0`**；在 `GPT-6-Astra` 上精简版 `v0.2-lean`（`29,879 B`，约 `12.6K` token）以 `13:7` 胜裸答（吻合均分 `4.65:3.75`）并消除了全量版内部编号外泄，而在高推理档 `GPT-6.2-Astra` 上三版技能仍弱于裸答（精简版 `4:16`），完整双模型对评数据与局限说明公开于 [`FIDELITY.md`](FIDELITY.md)。
 
-本地运行女娲结构与证据质检命令：
+历史角色结构检查还可选用本机已安装的下列工具。
 ```bash
 python3 ~/.agents/skills/huashu-nuwa/scripts/quality_check.py ./
 ```
