@@ -13,7 +13,7 @@
 [![Agent skill: SKILL.md](https://img.shields.io/badge/agent_skill-SKILL.md-6f42c1)](SKILL.md)
 ![.pptx output: OfficeCLI](https://img.shields.io/badge/.pptx_output-OfficeCLI-555)
 
-[看视频 Demo](#demo) · [功能 Features](#features) · [架构 Architecture](#architecture) · [快速安装 Install](#quick-install) · [不做什么 Boundaries](#boundaries) · [自检 Check](#check) · [相关项目 Related](#related-projects)
+[看视频 Demo](#demo) · [功能 Features](#features) · [架构 Architecture](#architecture) · [快速安装 Install](#quick-install) · [不做什么 Boundaries](#boundaries) · [自检 Check](#check) · [相关项目 Related](#related-projects) · [更新日志 Changelog](#changelog) · [引用 Citation](#citation) · [Star History](#star-history)
 
 <img src="assets/hero.svg" alt="示意图：左侧按文体分流，G1 期刊机制图有字框中位数 21，G3 专著概念小图形状中位数 8，G4b 重大标书整页竖图 99–156 个形状；右侧两个 p:sp 框由一条 p:cxnSp 原生连接符相连" width="900">
 
@@ -268,6 +268,46 @@ python3 ~/.agents/skills/huashu-nuwa/scripts/quality_check.py ./
 - **[alchaincyf/nuwa-skill（花叔 · 女娲 Skill 造人术）](https://github.com/alchaincyf/nuwa-skill)**：提供了认知框架蒸馏、先验对比、封存盲评、「更新与升级」增量迭代工作流与 `quality_check.py` 质检工具。
 - **[iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)**：提供了直接操控 OpenXML 原生 `shape` / `connector` / `table` 节点并执行结构校验的命令行基础设施。
 - **杨菊华老师及课题组同仁**：感谢杨老师在长期论文、专著与课题打磨中的审图指导。仓库不含原始业务文档；所有第三方协作账号均已做化名脱敏处理，幻灯片未署名审改框统一按「批注（推定）」标注。
+
+<a id="changelog"></a>
+
+## 更新日志 | Changelog
+
+| 版本 / Version | 改动 / Changes | 发布日期 / Release Date |
+| --- | --- | --- |
+| [0.2.0](https://github.com/lzhs1995/yang-ppt-framework/releases/tag/v0.2.0) | 25 项目多文体语料（82 条去重框图演化链、`G1`–`G6` 分流器）、反过度建造纪律与精简版 `SKILL.md`（29,879 B）。 / 25-project multi-genre corpus (82 deduplicated diagram chains, G1–G6 dispatcher), anti-overbuilding discipline and lean `SKILL.md`. | 2026-12-01 |
+
+完整记录见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/lzhs1995/yang-ppt-framework/releases)（Full history: [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/lzhs1995/yang-ppt-framework/releases)）。
+
+<a id="citation"></a>
+
+## 引用 | Citation
+
+如果 yang-ppt-framework 对已发表的研究有帮助，请引用（If yang-ppt-framework contributes to published work, please cite it）：
+
+```text
+Lu, R. (2026). yang-ppt-framework (Version 0.2.0) [Computer software]. https://github.com/lzhs1995/yang-ppt-framework
+```
+
+```bibtex
+@software{Lu_yang-ppt-framework_2026,
+author = {Lu, Ruipeng},
+license = {MIT},
+month = dec,
+title = {{yang-ppt-framework}},
+url = {https://github.com/lzhs1995/yang-ppt-framework},
+version = {0.2.0},
+year = {2026}
+}
+```
+
+GitHub 仓库侧栏的「Cite this repository」按钮会根据 [CITATION.cff](CITATION.cff) 给出相同的 APA 与 BibTeX 条目。
+
+<a id="star-history"></a>
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=lzhs1995/yang-ppt-framework&type=Date)](https://star-history.com/#lzhs1995/yang-ppt-framework&Date)
 
 ## License
 

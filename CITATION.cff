@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "yang-ppt-framework"
+abstract: "Agent skill distilling academic framework diagram thinking and native PowerPoint box-and-line craft for Codex, Claude Code, and Gemini CLI."
+authors:
+  - family-names: Lu
+    given-names: Ruipeng
+    alias: "盧瑞鵬"
+    affiliation: "Renmin University of China"
+repository-code: "https://github.com/lzhs1995/yang-ppt-framework"
+url: "https://github.com/lzhs1995/yang-ppt-framework"
+license: MIT
+version: 0.2.0
+date-released: 2026-12-01
+keywords:
+  - PowerPoint
+  - academic diagrams
+  - agent skill
+  - OfficeCLI
