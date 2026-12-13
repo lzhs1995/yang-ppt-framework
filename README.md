@@ -144,10 +144,7 @@ python3 -B -m unittest discover -s tests -v
 - **`v0.2` 的校准路径（归纳）**：基于 `25` 个非封存项目（按 `6` 大上位类别 `G1`–`G6`、含 `9` 个互斥子类归并共 `82` 条去重演化链，见 `references/sources/corpus-index.md` 第三节）的实测事实库，将百框竖卷与右侧方法泳道收窄回 `G4b` 重大标书路线图档位（`n=6` `[P18/F04]`，样本少），新增文体分流器、反过度建造纪律、专著四级体量与清样删图（`n=1` `[P30/F03]`，样本少）、短表功能色及多元特殊拓扑规制，并对定量陈述建立事实编号映射。
 - **`v0.2.0` 跨项目双模型盲评与精简定版**：在 5 个整项目封存题上，全仓带事实编号陈述经门审核对**判错 `0`、泄题命中 `0`**；在 `GPT-6-Astra` 上精简版 `v0.2-lean`（`29,879 B`，约 `12.6K` token）以 `13:7` 胜裸答（吻合均分 `4.65:3.75`）并消除了全量版内部编号外泄，而在高推理档 `GPT-6.2-Astra` 上三版技能仍弱于裸答（精简版 `4:16`），完整双模型对评数据与局限说明公开于 [`FIDELITY.md`](FIDELITY.md)。
 
-历史角色结构检查还可选用本机已安装的下列工具。
-```bash
-python3 ~/.agents/skills/huashu-nuwa/scripts/quality_check.py ./
-```
+自 v1.1 起，使用 `scripts/check_claims.py` 和 `tests/test_claims.py` 替代旧人物技能模板机检 `huashu-nuwa/quality_check.py`。
 
 ---
 
