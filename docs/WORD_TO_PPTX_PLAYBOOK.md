@@ -465,6 +465,10 @@ officecli get "$PPTX" '/slide[1]' --depth 1
 officecli close "$PPTX"
 ```
 
+**复核连接点。** 上面的蓝图生成独立示例。核对 [连接点修正版](../examples/Yang-connections.pptx) 时，在 `ppt/slides/slide1.xml` 中同时看形状 ID 和连接点索引 `idx`。连接符 `100023` 从上框 `100003` 的底边（`idx=2`）连到下框 `100006` 的顶边（`idx=0`）。其他形状按各自的连接点核对。
+
+用 LibreOffice 预览，放大左栏检查箭头是否穿过文字。要检查移动后的连接，在 PowerPoint 中另存副本，轻移「提出问题」框，保存并重开，查看两端是否仍贴着框边。
+
 ---
 
 ### Step 4：导出矢量 `.emf` 回嵌 Word `.docx` 并锁死图题分页

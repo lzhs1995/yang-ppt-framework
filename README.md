@@ -36,6 +36,10 @@
 
 [Compare the two versions of case C02](https://www.youtube.com/watch?v=Vth0ChlOHFw) to see why “empirical analysis” became “empirical argument” in the project diagram Ruipeng Lu drew, then inspect a connector in a separate PowerPoint example made with officecli.
 
+**动手试一次。** 打开[连接点修正版](examples/Yang-connections.pptx)，另存副本。沿左栏箭头从「提出问题」看到「经验论证」，再把首行中栏的研究问题换成自己的。左栏保留阶段名。
+
+**Try it.** Save a copy of the [example with corrected connection points](examples/Yang-connections.pptx). Follow the arrow down the left column, then edit the research question in the top middle box.
+
 ## 为什么用 | Why use it
 
 | 没有它 | 有了它 |
@@ -69,16 +73,16 @@
 
 ## 功能 | Features
 
-<p align="center"><img src="assets/features-overview.png" width="100%" alt="图 1：演示片的六个场景。1 案例 C02 初稿 S04 的「经验分析」到定稿 S10 改为「经验论证」；2 定稿删去 Why、What、How 英文括注；3 定稿三列：认识阶段、论证性质、子课题；4 沿中栏经验论证追到子课题二、三、四；5 仓库示例 demo_yang_framework.pptx；6 slide1.xml 里连接符起点 100003、终点 100006"></p>
+<p align="center"><img src="assets/features-overview.png" width="100%" alt="图 1。PowerPoint 中的 C02 初稿和定稿对照，中栏由「经验分析」改为「经验论证」，右下是可编辑的连接符示例。"></p>
 
-图 1 取自演示片的六个场景，编号对应下列各项。1–4 按公开案例 C02 的摘录排版；5–6 是 LibreOffice 渲染的 `examples/demo_yang_framework.pptx`（与 `main` 上的文件 SHA-256 相同），连接符端点是命令实测输出。
+图 1 由三张 PowerPoint 窗口截图合成。先看左下角初稿，再对照上方的定稿。两页按[公开案例 C02 的摘录](references/casebook.md)重建，右下角另用[可编辑示例](examples/Yang-connections.pptx)演示连接符。视频保留了 [`078e00c` 版](https://github.com/lzhs1995/yang-ppt-framework/commit/078e00c921496ad5f4e6a55b16dda91a2a194e1a)的[原始示例](examples/demo_yang_framework.pptx)。
 
 1. **改稿前后对照。** 案例卡把过程稿和定稿放在一起读。案例 C02 初稿第 4 页中列写「经验分析」，定稿第 10 页改成与「理论论证」对仗的「经验论证」（[`references/casebook.md`](references/casebook.md)）。
 2. **删去讲义式脚手架。** 同一案例的定稿删去左列「（Why）」「（What）」「（How）」三处英文括注。
 3. **按论证结构排版。** 定稿改用三列横向阶梯：左列认识阶段，中列论证性质，右列子课题。
 4. **从图上追出承接关系。** 沿中列的「经验论证」往右读，能找到共同承接它的子课题二、三、四。
-5. **原生可编辑的 PPTX。** [`examples/demo_yang_framework.pptx`](examples/demo_yang_framework.pptx) 用 officecli 生成，有 25 个 `p:sp` 形状和 15 根 `p:cxnSp` 连接符，没有位图和组合，在 PowerPoint 里能逐框修改。
-6. **连接符两端绑在框上。** 示例里从「提出问题」到「经验论证」的连接符，在 `slide1.xml` 里起点是 `stCxn id="100003"`，终点是 `endCxn id="100006"`。
+5. **原生可编辑的 PPTX。** [`examples/Yang-connections.pptx`](examples/Yang-connections.pptx) 基于 officecli 生成的原稿校正连接点，有 25 个 `p:sp` 形状和 15 根 `p:cxnSp` 连接符，没有位图和组合，在 PowerPoint 里能逐框修改。
+6. **连接符两端绑在框上。** 示例里从「提出问题」到「经验论证」的连接符，在 `slide1.xml` 里起点是 `stCxn id="100003"`，终点是 `endCxn id="100006"`。[修正版](examples/Yang-connections.pptx) 保留两个框的 ID，把连接符 `100023` 的起点调到上框底边，终点仍在下框顶边。在右下角的 PowerPoint 窗口中，箭头只出现在两个框之间。
 
 图里没有拍到的：
 
@@ -97,7 +101,7 @@
 - **构图与审图（1 → 2，4–6）。** Agent 读 `SKILL.md`，先过分流器定档位，再按第①层给出构图方案或审图意见。遇到具体问题时，按需读 `references/` 里的案例卡、原话与审改样本和语料索引。
 - **直出 `.pptx`（3、7 → 9 → 10）。** 需要可编辑的 PPT 时，第②层给出画布、字号、字体和连接符规则，Agent 按实战手册调用 OfficeCLI 写入原生形状和连接符，再用 `officecli validate` 检查。
 - **回嵌 Word（10 → 11）。** 定稿在 PowerPoint 里导出为 `.emf`，再用 `officecli add --type image` 插回 `.docx` 的目标段落，宽度对齐版心，图题与图同页。
-- **公开示例（8）。** `examples/demo_yang_framework.pptx` 是用 officecli 生成的示例，图 1 的 5、6 两格用的就是它。
+- **公开示例（8）。** 视频演示了 `examples/demo_yang_framework.pptx`。图 1 的第 5、6 项使用校正过连接点的 `examples/Yang-connections.pptx`。
 
 ---
 
@@ -193,7 +197,8 @@ yang-ppt-framework/
 ├── docs/
 │   └── WORD_TO_PPTX_PLAYBOOK.md       # 从 Word 课题申报书到原生「一框一线」PPTX 的实战手册
 ├── examples/
-│   └── demo_yang_framework.pptx       # 用 officecli 生成的原生「一框一线」可编辑示例 PPTX
+│   ├── demo_yang_framework.pptx       # 视频使用的 OfficeCLI 原始示例
+│   └── Yang-connections.pptx          # 图 1 右下窗口所用的连接点修正版
 └── references/
     ├── casebook.md                    # 24 张跨文体构图/减法/统稿/特殊拓扑实证案例卡（C01–C24）
     ├── voice.md                       # 7 类场景 18 段图面词组、批注（推定）与修订手迹样本（V01–V18）
