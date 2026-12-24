@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">从文体分流到 PowerPoint 一框一线</title>
+  <desc id="hero-desc">左图列举三种文体的实测图形规模。右图取公开示例中的两个框及其原生连接符，展示 PowerPoint 对象类型。</desc>
+  <style>
+    text{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#172c26}
+    .code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+    .green{fill:#215c49}.muted{fill:#425c53}
+  </style>
+  <rect x="1" y="1" width="1198" height="498" rx="10" fill="#f8faf8" stroke="#9bada4" stroke-width="2"/>
+  <g font-size="18" font-weight="600" class="green">
+    <text x="40" y="45" class="green">yang-ppt-framework</text>
+    <text x="1160" y="45" text-anchor="end" class="muted">示意图</text>
+  </g>
+  <text x="40" y="108" font-size="45" font-weight="650">先按文体选框架，再用原生对象连线</text>
+  <path d="M40 139H1160M660 165V411" fill="none" stroke="#b8c5bd" stroke-width="2"/>
+  <text x="40" y="192" font-size="24" font-weight="650">文体与图类分流</text>
+  <text x="691" y="192" font-size="24" font-weight="650">PowerPoint 原生对象</text>
+  <path d="M51 252v141m0-141h22m-22 70h22m-22 71h22" fill="none" stroke="#6d897c" stroke-width="2"/>
+  <g font-size="20">
+    <text x="86" y="260" class="code green">G1</text><text x="153" y="260">期刊机制图</text><text x="364" y="260">有字框中位数 21</text>
+    <text x="86" y="330" class="code green">G3</text><text x="153" y="330">专著概念小图</text><text x="364" y="330">形状中位数 8</text>
+    <text x="86" y="400" class="code green">G4b</text><text x="153" y="400">重大标书整页竖图</text><text x="364" y="400">99–156 个形状¹</text>
+  </g>
+  <g fill="#fff" stroke="#1c2c25" stroke-width="2">
+    <rect x="693" y="244" width="155" height="74"/><rect x="989" y="244" width="168" height="74"/>
+    <path d="M848 281h137" fill="none"/><path d="m977 275 10 6-10 6" fill="none"/>
+  </g>
+  <g font-size="22" text-anchor="middle"><text x="771" y="290">提出问题</text><text x="1073" y="290">经验论证</text></g>
+  <g class="green" font-size="18" text-anchor="middle"><text x="771" y="348" class="code green">p:sp</text><text x="917" y="348" class="code green">p:cxnSp</text><text x="1073" y="348" class="code green">p:sp</text></g>
+  <text x="693" y="400" class="muted" font-size="17">officecli 生成的可编辑示例</text>
+  <path d="M40 429H1160" stroke="#b8c5bd"/>
+  <text x="40" y="468" font-size="16" class="muted">¹ 该范围来自同一项目的六条演化链。</text>
+  <text x="1160" y="468" font-size="16" text-anchor="end" class="muted">语料索引：references/sources/corpus-index.md</text>
+</svg>
