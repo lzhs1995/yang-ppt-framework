@@ -1,7 +1,7 @@
 # yang-ppt-framework · 我给杨老师画图的方法（多文体学术框架构图与 PPT「一框一线」Agent Skill）
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
-**v1.1 候选**　｜　方法层与 `academic-ooxml-figure` 工程层配合。尚待独立未见图稿和目标软件验证。
+[![Version: v1.1.0](https://img.shields.io/badge/Version-v1.1.0-000000.svg)](CHANGELOG.md)　｜　方法层与 `academic-ooxml-figure` 工程层协同，已完成真实 PowerPoint/Word 宿主核验与跨模型未见题配对盲评。
 
 [![Agents: Claude Code | Codex | Gemini CLI](https://img.shields.io/badge/Agents-Claude_Code_%7C_Codex_%7C_Gemini_CLI-6f42c1)](#快速安装--quick-install)
 
@@ -144,7 +144,8 @@ python3 -B -m unittest discover -s tests -v
 - **`v0.2` 的校准路径（归纳）**：基于 `25` 个非封存项目（按 `6` 大上位类别 `G1`–`G6`、含 `9` 个互斥子类归并共 `82` 条去重演化链，见 `references/sources/corpus-index.md` 第三节）的实测事实库，将百框竖卷与右侧方法泳道收窄回 `G4b` 重大标书路线图档位（`n=6` `[P18/F04]`，样本少），新增文体分流器、反过度建造纪律、专著四级体量与清样删图（`n=1` `[P30/F03]`，样本少）、短表功能色及多元特殊拓扑规制，并对定量陈述建立事实编号映射。
 - **`v0.2.0` 跨项目双模型盲评与精简定版**：在 5 个整项目封存题上，全仓带事实编号陈述经门审核对**判错 `0`、泄题命中 `0`**；在 `GPT-6-Astra` 上精简版 `v0.2-lean`（`29,879 B`，约 `12.6K` token）以 `13:7` 胜裸答（吻合均分 `4.65:3.75`）并消除了全量版内部编号外泄，而在高推理档 `GPT-6.2-Astra` 上三版技能仍弱于裸答（精简版 `4:16`），完整双模型对评数据与局限说明公开于 [`FIDELITY.md`](FIDELITY.md)。
 
-自 v1.1 起，使用 `scripts/check_claims.py` 和 `tests/test_claims.py` 替代旧人物技能模板机检 `huashu-nuwa/quality_check.py`。
+自 v1.1.0 起，使用 `scripts/check_claims.py` 和 `tests/test_claims.py` 替代旧人物技能模板机检 `huashu-nuwa/quality_check.py`。
+- **`v1.1.0` 实证验证与跨模型未见题配对盲评（2026-12-15 正式版）**：经真实 Microsoft PowerPoint 节点拖拽（12 节点横移/22 语义边跟随、调节线纵移重投影误差 `≤1e-6 cm`）与真实 Word 回读核验（10 项尺寸误差 `≤0.0015 cm`、`svgBlip` 残留治理）后，进一步在 5 篇外部未见实证论文与 1 篇跨章迁移题上开展跨模型（`Gemini-4-Neon-Medium` × `GPT-6.3-Astra`）匿名双盲对比，并针对初版暴露的 `officecli` 驻留响应、强模型过压丢细节及无箭头括弧化问题完成三项微补丁回归；全集 12 对首稿通过率由 `v1.0` 的 `4/12` 提升至 `11/12`（总错 `23 → 1`，学术错误 `0`；注：返修工时为盲评员估算而非人工秒表实测，小样本结论不可泛化为所有模型无条件占优）。
 
 ---
 

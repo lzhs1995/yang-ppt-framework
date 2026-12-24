@@ -5,12 +5,12 @@ All notable changes to `yang-ppt-framework` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased] v1.1 候选
+## [1.1.0] - 2026-12-15
 
-- 新增学术关系判别、图表分工、按稿次保护作者原意和实证图法参考页。新增独立精简提示供配对。
-- 明确实际版心和裁切策略、三类连接线、可复现统计图和人工自由路径的区别，补充原生编辑与修订态检查。
-- 修正专著案例中总构架和章导言图的分类。台账中的历史正文回指存档，变更日志重新定位。新增校验器和回归测试。
-- 旧版标称高度与时间轴例外按稿次保留。更新的原稿和验收册回读数据见 `references/golden-2026-nsfc-finals.md`。
+- 新增第 0 步学术关系判别、图表分工、按稿次保护作者原意、`references/empirical-econometric-motifs.md` 实证图法页及独立精简提示 `references/lean.md`。
+- 明确实际 Word 版心与裁切策略、三类连接线角色、可复现统计图与人工自由路径逐对象核验，并结合跨模型未见题双盲回归校准分层字数清晰区（`≤340`）、强制有向双端绑定语义箭头及左右防裁切/紧框余量。
+- 修正专著案例中全书总构架（1 幅）与章导言图（9 幅）分类；全量 502 条事实台账历史正文回指存档，新增 `scripts/check_claims.py` 与 `tests/test_claims.py` 取代旧模板机检。
+- 配合工程层 `academic-ooxml-figure` 完成真实 PowerPoint/Word 宿主演练与跨模型未见题盲评回归（12 对首稿通过率 `11/12`、0 学术错误；原稿与验收册回读见 `references/golden-2026-nsfc-finals.md`）。
 
 ## [1.0.0] - 2026-12-11
 
